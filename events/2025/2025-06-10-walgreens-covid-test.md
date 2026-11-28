@@ -4,6 +4,11 @@ On Tuesday 2025-06-10, I took an at-home COVID test that I had
 purchased from Walgreens (I keep unexpired tests of this sort in stock
 all the time) and got a negative result.
 
+This was in the context of the [2025-06 respiratory infection (likely
+common cold)](2025-06-respiratory-infection-likely-common-cold.md) and
+was part of what led me to conclude that this was the common cold
+rather than COVID.
+
 You can see a video explaining how to take the test
 [here](https://www.youtube.com/watch?v=WysIeHFQHO4). I watched the
 video and read through the instructions that were in the test packet

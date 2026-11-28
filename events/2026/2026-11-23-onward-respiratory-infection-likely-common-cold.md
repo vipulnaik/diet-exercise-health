@@ -349,8 +349,8 @@ cold. A few concrete things I did based on the discussion:
   and right forehead, my temperature reading ranged between 98.2 and
   98.7 degrees Fahrenheit, ruling out fever.
 
-* STILL PENDING: Covid and flu test (I have the test at home, but I
-  need to take it).
+* I took the COVID and flu test on 2026-11-28; more information is
+  [here](2026-11-28-walgreens-covid-and-flu-test.md).
 
 #### Supplement changes
 
@@ -416,7 +416,9 @@ I determined that this was likely a common cold.
   * My symptoms fit the "above-the-neck" archetype. For instance, my
     coughing felt dry and throat-driven rather than chest-driven.
 
-* STILL PENDING rapid test results
+* My Walgreens rapid test results for COVID, Flu A, and Flu B were all
+  negative. More information
+  [here](2026-11-28-walgreens-covid-and-flu-test.md).
 
 ### Question mark about source of exposure
 
@@ -478,8 +480,15 @@ me sick.
 
 ### Comparison with June 2025
 
-The June 2025 incident is a useful comparison point. Based on evidence
-so far TODO refine once things end, it was much more significant.
+The June 2025 incident is a useful comparison point.
+
+Similarities:
+
+* Peak nose-blowing frequency and facial tissue pack turnover was
+  similar, and the duration of onset and shape were also fairly
+  similar, though exact comparison is difficult because recording
+  practices were less refined during the June 2025 incident. TODO
+  update after this incident subsides.
 
 Causal differences:
 
@@ -500,9 +509,6 @@ Symptom differences:
 * The congestion in June 2025 was significant enough to affect my
   sense of taste and smell.
 
-* Peak nose-blowing frequency and facial tissues pack turnover appear
-  to have been higher in June 2025.
-
 * The impact on exercise appears to have been more significant in June
   2025, though it's hard to separate out the biological impact from me
   just deciding to more completely stop exercise, as well as the
@@ -521,3 +527,9 @@ Other differences:
   started, due to general improvements to Slack self-chat logging. I
   also have the benefit of running my thoughts by Claude, and building
   on that.
+
+* The at-home test I took this time covered Flu A and B in addition to
+  COVID-19; the test I took in June 2025 only covered COVID-19. This
+  change was a direct result of a learning from the June 2025 incident
+  where I wished I had access to at-home flu testing so that I had
+  more information on that front.
