@@ -1342,8 +1342,8 @@ insert into food_preparations_and_openings(preparation_or_opening_date, food_typ
   /* new bottle/packet openings as the old ones finished */
   ('2026-11-25','TJ Almond Milk',1,1,null,null),
   ('2026-11-25','TJ Walnuts',1,2,null,null),
-  ('2026-11-25','Kite Hill Greek Style Plant-Based Yogurt',1,2,null,null),
-  ('2026-11-26','Ezekiel Sprouted Flourless Tortillas',1,2,null,null),
+  ('2026-11-25','Kite Hill Greek Style Plant-Based Yogurt',1,2,'2026-11-28',1), /* consumption spread out more than usual so I can delay the next purchase given my respiratory infection that makes me want to avoid going into stores for the time being */
+  ('2026-11-26','Ezekiel Sprouted Flourless Tortillas',1,2,'2026-11-28',1),
   ('2026-11-26','TJ Roasted Seaweed',1,2,null,null),
   ('2026-11-27','TJ Miso Ginger Broth',1,2,null,null);
   /* Double-check the date and meal index before committing */
