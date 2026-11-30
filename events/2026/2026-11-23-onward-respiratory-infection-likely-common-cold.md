@@ -16,10 +16,11 @@ infection](../2025/2025-06-respiratory-infection-likely-common-cold.md).
 
 ### Sore throat / dryness (peaked over the period from 2026-11-23 to 2026-11-25)
 
-This was the most central symptom. The evolution of the symptom is
-discussed in the chronology of events.
+This was the most central initial symptom, but it also cleared
+relatively early. The evolution of the symptom is discussed in the
+chronology of events.
 
-### Sneezing and runny nose (2026-11-24 onward, peaking around 2026-11-26 and 2026-11-27)
+### Sneezing and runny nose (2026-11-24 onward, peaking 2026-11-26 to 2026-11-28)
 
 I had a slightly increased rate of sneezing and runny nose. The
 increased sneezing likely started 2026-11-24 (many of the sneezes were
@@ -27,7 +28,15 @@ outdoors so they didn't make it to Slack self-chat logs) and peaked
 around the evening/night of 2026-11-26. Gradual mucus build-up peaked
 around 2026-11-26 evening and 2026-11-27 morning and early afternoon,
 with regular nose blowing and a reduced frequency of sneezing on
-2026-11-27.
+2026-11-27. The nose-blowing frequency continued to be high (though a
+little lower than 2026-11-27) on 2026-11-28.
+
+The nose-blowing frequency reduced considerably on 2026-11-29. The
+afternoon of 2026-11-29 was also the first time I recorded a dry nose
+(that had been dry for long enough for dried mucus) since 2026-11-25,
+when I last recorded this (normally, my nose runs dry most of the time
+and only occasionally needs nose-blowing, so this is a return to
+normal).
 
 ### Intermittent dry (throat-driven) coughing
 
@@ -37,10 +46,16 @@ chest-driven.
 
 ### Head/neck/shoulder soreness and reduced strength (seen on 2026-11-25 and 2026-11-26)
 
-I experienced increased soreness of the head, neck, and shoulder. This
-was not enough to detract or debilitate me in day-to-day activities
-(such as carrying groceries or doing meal prep) but showed up in
-reduced performance on hand gripper exercises.
+I experienced increased soreness of the head, neck, and shoulder early
+on. This was not enough to detract or debilitate me in day-to-day
+activities (such as carrying groceries or doing meal prep) but showed
+up in reduced performance on hand gripper exercises.
+
+I also experienced soreness in my right shoulder on 2026-11-29 (past
+midnight from 2026-11-28) before going to sleep, and then again on
+2026-11-29 morning after waking up. I believe this was some mix of a
+secondary effect from frequent nose-blowing and carrying laundry while
+in a somewhat lower-energy state. It recovered relatively quickly.
 
 ### Increased system-level fatigue and slowness (seen 2026-11-25 onward, may have been present earlier)
 
@@ -58,7 +73,11 @@ I also felt a little bit slower and lazier when doing cognitive work,
 though the effect was more around activation and context switching
 than doing tasks when in flow.
 
-### Increased light and sound sensitivity
+I skipped exercise on 2026-11-27 and 2026-11-28, at the peak of my
+runny nose. When I resumed exercise on 2026-11-29, I saw the same
+somewhat reduced performance (jogging duration of 23 minutes).
+
+### Increased light and sound sensitivity (mostly seen 2026-11-24 and 2026-11-25)
 
 My light and sound sensitivity were a little higher than usual. For
 instance, I decided to put hands over ears in response to sirens from
@@ -76,6 +95,84 @@ I had, prior to getting the runny nose, experienced weird changes to
 the taste and smell of food. I did not experience any changes to the
 taste and smell of food this time around. This was something I was
 deliberately on the lookout for.
+
+### More time taken to go to sleep (likely a secondary symptom of nasal congestion)
+
+I took much longer than usual to go to sleep on the nights of
+2026-11-26 (going into 2026-11-27) and 2026-11-27 (going into
+2026-11-28). On both days, I believe this to be a secondary effect of
+nasal congestion. When I transition to a sleeping state, the rate of
+mucus production goes down; however, this process of mucus production
+decline itself takes some time, so the first few minutes after going
+to sleep, I was still at an elevated level of mucus
+production. Therefore, even though I blew my nose right before going
+to sleep, I needed to blow my nose about 15 to 25 minutes after going
+to sleep on both days, and it was only after that that I was able to
+go to sleep. Therefore, instead of the usual 15 to 20 minutes to go to
+sleep, I took about 30 to 40 minutes on each day.
+
+My time taken to go to sleep on the other days was fairly normal,
+which is in line with the lower levels of nasal congestion on those
+days.
+
+### Minor digestive cycle disruption (likely a secondary effect)
+
+I did not have any highly unusual digestive symptoms. However, I did
+notice an increased frequency of digestive symptoms that happen
+relatively infrequently.
+
+* On two days, I did not have a strong bowel movement urge after
+  waking up, and on one of these days, my bowel movement volume was
+  much lower than usual. While absence of strong bowel movement urge
+  happens occasionally (particularly during cold weather) and low
+  bowel movement volume happens about once a month, the clustering of
+  two such incidents over a time period where there were no other
+  explanatory factors (extreme cold, waking up unusually early,
+  unusual food the previous day) suggest that the infection might have
+  diverted resources.
+
+* On several days over this period, I noticed small underwear stains
+  (usually white, flaky stuff) at the end of the day. These happened
+  during the day time, rather than prior to bowel movement. The
+  baseline frequency of such stains over the past few months is around
+  one a month, though there is a cluster tendency. While there could
+  be an independent cause for the cluster, I suspect the infection had
+  some indirect systemic effects causing this.
+
+The one confounder here is the sauerkraut pause that I started on
+2026-11-24; the reduction in probiotic consumption, indirectly caused
+by the sore throat that was an early symptom of the respiratory
+infection, could itself have digestive implications. Another
+confounder toward the end is that I ran out of some foods on
+2026-11-27 (vegan yogurt and tortillas) and in fact, slowed down vegan
+yogurt consumption for the days before, so as to avoid a store trip to
+avoid spreading the infection at its peak. The vegan yogurt is the
+other main probiotic source.
+
+### Increased irritability / poor mood (mild and at least partly secondary via scheduling effects)
+
+On Sunday 2026-11-29, after the nose-blowing frequency dropped, I
+noticed a significant mood improvement from the past two days, even
+though I hadn't specifically thought of myself as irritable during the
+past two days.
+
+The irritability was likely some mix of the direct physiological
+effect and the scheduling effect. Specifically, the frequent
+nose-blowing and subsequent handwashing meant frequent interruptions
+to whatever I was doing, which meant that a task often ended up taking
+a lot more wall clock time than the time I was actually spending on
+it. This contributed to an off-color feeling of not being in control
+of time. This was compounded by working on a research task with Claude
+as a filler, so between nose-blowing and the research task, I often
+ended up not actually doing my primary activity (like washing dishes)
+even while nominally doing it.
+
+It was only after explicitly articulating the time cost of frequent
+nose-blowing, added up over the day, that I could better appreciate
+this. While the time cost is somewhat unavoidable, I might be better
+able to adjust my expectations of what I can realistically do on a
+day, which might somewhat alleviate the irritability (though the
+physiological component remains).
 
 ## Progression by day
 
