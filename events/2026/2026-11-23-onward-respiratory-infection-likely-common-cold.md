@@ -823,6 +823,33 @@ incidents or healthy baselines might give actionable insights:
   nose-blowing. However, congestion in the dominant nostril is more of
   a bother because that's where I am trying to breathe from.
 
+  My current theory is as follows:
+
+  * The nose-blowing urge is usually driven by the dominant nostril
+    accumulating enough mucus that it feels like it's risking airflow.
+
+  * The non-dominant nostril accumulates mucus faster than the
+    dominant nostril because there's less airflow back and forth to
+    disrupt or swallow the mucus.
+
+  During a period of elevated mucus production, shortly after both
+  nostrils are cleared with a nose-blowing, both nostrils accumulate
+  sizable amounts of mucus, and the dominant nostril's accumulation
+  crosses the threshold where it triggers the nose-blowing urge. At
+  this time, the non-dominant nostril has even more mucus, which is
+  why I notice an imbalance.
+
+  During times of normal mucus production, it takes one or more nasal
+  cycles for enough mucus to accumulate after nose-blowing, for
+  another nose-blowing to be due. By this time, both nostrils have
+  taken roughly equal turns being dominant and non-dominant, so the
+  accumulation in both nostrils is roughly similar.
+
+  Or, as is typical for me, the nostril dries (more so when not
+  dominant) so it ends up as dried mucus and there's no nose-blowing
+  needed at all (and again, there is no meaningful difference between
+  the nostrils because it is accumulated over several nasal cycles).
+
 * There is a distinction between sneezes that could be avoided by
   nose-blowing on time, and sneezes that occur for other reasons, or a
   mix. There is a complicated spectrum of possibilities. Under normal
