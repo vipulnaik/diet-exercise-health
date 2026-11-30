@@ -8,6 +8,12 @@ Sections of this document:
 * [Diagnosis: likely common cold](#diagnosis-likely-common-cold)
 * [General observations](#general-observations)
 
+## Executive summary
+
+I got a respiratory infection, likely a common cold, with symptom
+onset on 2026-11-23, and peak nose-blowing from 2026-11-26 evening to
+2026-11-28. The cause and mechanism are a mystery.
+
 Useful comparison point: [June 2025 respiratory
 infection](../2025/2025-06-respiratory-infection-likely-common-cold.md).
 
