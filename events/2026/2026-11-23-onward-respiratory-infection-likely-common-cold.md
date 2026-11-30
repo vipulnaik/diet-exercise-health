@@ -6,6 +6,7 @@ Sections of this document:
 * [Symptoms](#symptoms)
 * [Progression by day](#progression-by-day)
 * [Diagnosis: likely common cold](#diagnosis-likely-common-cold)
+* [General observations](#general-observations)
 
 Useful comparison point: [June 2025 respiratory
 infection](../2025/2025-06-respiratory-infection-likely-common-cold.md).
@@ -422,9 +423,9 @@ logs). Things quieted for a few hours after my first meal, then picked
 up again later in the evening, with a total of 8 nose-blowing events
 and 5 sneezes over the last 7.5 hours I was awake.
 
-### Friday 2026-11-27: increased protective measures, Claude discussion, skipping of exercise, decision to defer outdoor trip to get past peak secretion
+### Friday 2026-11-27: peak nose-blowing, increased protective measures, Claude discussion, skipping of exercise, decision to defer outdoor trip to get past peak secretion
 
-#### Claude discussion early in the day
+#### Claude discussion early in the day, plus decision to defer outside trips
 
 Shortly after waking up, I had a [long private Claude
 conversation](https://claude.ai/chat/cd774604-cb99-4ef3-aaac-9d7c2478518f)
@@ -478,7 +479,135 @@ a little higher than what it had been the previous night.
 
 The ratio of sneezes to nose-blowing events was down significantly.
 
-TODO add more details once the day ends.
+It was around 4 PM in the afternoon that the rate of nose-blowing
+started going up. Previously, nose-blowing was happening every 30 to
+60 minutes, with some variability in exactly how much. Starting around
+4 PM, I could experience mucus build-up in both nostrils shortly after
+nose-blowing, and by around 30 minutes in, felt the need to blow my
+nose. So, rather than a behind-the-scenes sporadic build-up, it was a
+perceptible build-up process with anticipation. By later in the
+evening, the interval had dropped to about 20 to 25 minutes, and
+occasionally I would blow my nose 10 minutes after the previous
+nose-blowing, usually because the previous nose-blowing had not been
+very thorough.
+
+### Saturday 2026-11-28: nose-blowing near but slightly below peak, continued protective measures, COVID and flu test, skipping of exercise, continued deferral of outdoor trips in contact with others
+
+#### Decision to not go to the store
+
+Despite running out of vegan yogurt, I decided not to go to Berkeley
+Bowl to get more vegan yogurt, as I expected I was fairly contagious
+and my nose-blowing interval was low enough that there was a risk of
+nose-blowing or sneezing in store. I did leave my house for laundry in
+the building, but this didn't involve direct contact with others as
+the laundry room was not currently or recently occupied.
+
+#### COVID and flu test
+
+I took a rapid nasal swab test for COVID and flu in the early
+afternoon. I keep a stock of unexpired rapid tests for such cases, and
+the test came handy. The test was negative. More information is
+[here](2026-11-28-walgreens-covid-and-flu-test.md).
+
+#### Supplement changes
+
+I followed exactly the same routine of extra supplements as I had
+followed starting 2026-11-24, with one stock-driven exception: I did
+not have n-acetylcysteine (NAC) with the first meal because the bottle
+was empty. I opened the bottle before the second meal and had the 1
+capsule with the second meal, but that's less than the increased 3 per
+day, and in line with my usual 1 per day.
+
+#### Diet changes
+
+I continued my sauerkraut pause (and also continued to benefit from
+the omission of cayenne pepper in the earlier eggplant meal
+prep).
+
+I also finished vegan yogurt with the first meal, and because of my
+decision not to go to the store, I did not have any vegan yogurt with
+my second meal.
+
+#### Exercise changes
+
+I continued my skipping of all exercises in light of near-peak nasal
+congestion. The skipping of exercise also helped combat the time
+squeeze due to the large amount of time spent on nose-blowing and the
+COVID and flu test and its documentation.
+
+#### Symptom changes
+
+Overnight, I needed to blow my nose once after 23 minutes after
+officially going to sleep, and only then was I able to go to sleep. I
+also needed to blow my nose as soon as I woke up, though I don't think
+I got up mid-sleep to blow my nose after fully falling asleep.
+
+My nose-blowing frequency was variable during the day, but generally a
+little less frequent than the peak of the afternoon/evening on
+2026-11-27. Interestingly, it was a little higher in the evening when
+washing dishes (compared to seated work), perhaps because of the
+stimulation from cold water or additional work of breathing from light
+movement. Later in the day, when I did laundry, I was able to avoid
+nose-blowing while in the laundry room by blowing my nose shortly
+before leaving and then after returning. However, the cold exposure in
+the journey downstairs led to a (slightly delayed) extra round of
+sneezing after the post-trip nose-blowing, leading to a secondary
+nose-blowing for post-sneeze cleanup.
+
+The nose-blowing frequency reduced to about once every 30 to 40
+minutes after I was done with laundry, in the couple of hours before
+going to sleep, and I didn't even need to blow my nose immediately
+before going to sleep.
+
+### Sunday 2026-11-29: significant improvement, continued skipping of outdoor trips
+
+It was raining on this day, so continued skiping of outdoor trips made
+sense. I anyway had a lot of personal chores to do indoors.
+
+#### Supplement changes
+
+I followed exactly the same routine of extra supplements as I had
+followed starting 2026-11-24.
+
+#### Diet changes
+
+I resumed sauerkraut now that the sore throat was cleared and I was
+past the congestion peak.
+
+#### Exercise changes
+
+I resumed hand gripper exercises and indoor jogging; I also did
+balance exercises along with rice prep.
+
+My hand gripper exercise performance (on 200 lbs) was within normal
+range, with peak strength being below normal but repetition counts
+being normal.
+
+For indoor jogging, I managed a duration of 23 minutes instead of my
+usual 30 to 40 minutes. This was partly a conservative stopping
+decision, as I decided to stop when I started feeling nasal congestion
+build up and some systemic fatigue, rather than reaching a point of
+leg exhaustion.
+
+My balance exercise performance was completely normal.
+
+I continued to skip strength exercises.
+
+#### Symptom changes
+
+I fell asleep normally and had a relatively normal sleep. Although I
+did need to blow my nose upon waking up, it was not at the point where
+it was making my sleep unpleasant; urination was still the forcing
+function that got me out of bed.
+
+I blew my nose about once every 40 to 80 minutes for the next few
+hours, with many of the nose-blowings more preventive/preemptive than
+reflecting unbearable build-up.
+
+A few hours after waking up, I recorded a dry nose (with dried mucus)
+for the first time since 2026-11-25. Normally, my nose runs dry most
+of the time and only occasionally needs nose-blowing, so this is a
+return to normal.
 
 ## Diagnosis: likely common cold
 
@@ -630,3 +759,74 @@ Other differences:
   change was a direct result of a learning from the June 2025 incident
   where I wished I had access to at-home flu testing so that I had
   more information on that front.
+
+## General observations
+
+This information might be useful for future planning; however, I am
+not sure of its generality since it's based on a limited sample. Some
+of it overlaps with other sections, but it's framed here as general
+hypotheses.
+
+### Secondary effects (scheduling)
+
+* Peak nasal congestion means it takes longer to get to sleep as mucus
+  production takes time to downregulate. I need to budget for this.
+
+* Nose-blowing, at peak frequency, can take a significant chunk of
+  time out of the day, when you add the nose-blowing and followup
+  handwashing and facial tissue replacement. It can also interrupt
+  flow in other things and make the nominally worked-upon task seem to
+  take longer.
+
+### Secondary effects (physical comfort)
+
+* Frequent handwashing after nose-blowing can take its toll on
+  hands. More frequent vaseline hydrating lotion application, even
+  outside the default triggers I use, can help compensate.
+
+### Secondary effects (stocks) and implications
+
+* The increased facial tissue pack turnover is a known phenomenon, and
+  is the reason I keep significant stock of facial tissues despite low
+  normal turnover. This incident reiterates that. This was already on
+  my radar.
+
+* One thing I had not explicitly factored in was moisture accumulation
+  on the towel I use for drying my hands after handwashing. With
+  frequent nose-blowing and handwashing, the towel gets wet much more
+  quickly. On the two peak days (2026-11-27 and 2026-11-28) I had to
+  switch my towel within the day (normally, I use one towel per
+  day). A buffer of clean towels is therefore particularly helpful. If
+  running low on towels, I should consider using dish towels for
+  wiping hands, or paper towels if dish towels are running low too.
+
+* Food stocking was somewhat of a problem, but fortunately not an
+  acute one. It may have ben a good idea to be more aggressive with
+  stocking food as soon as I got sore throat symptoms. In particular,
+  an earlier-than-usual Berkeley Bowl yogurt trip could have helped.
+
+### Nasal cycle, nose-blowing, and breathing patterns
+
+These are currently more at the level of fun facts than things with
+clear behavioral implications; however, comparison with other
+incidents or healthy baselines might give actionable insights:
+
+* In almost all cases, the more congested nostril tends to be the one
+  that is *not* dominant in the nasal cycle as of now, or (in cases of
+  deviation from now) averaged over the period since the last
+  nose-blowing. However, congestion in the dominant nostril is more of
+  a bother because that's where I am trying to breathe from.
+
+* There is a distinction between sneezes that could be avoided by
+  nose-blowing on time, and sneezes that occur for other reasons, or a
+  mix. There is a complicated spectrum of possibilities. Under normal
+  healthy conditions, most of my sneezes are in response to
+  environmental triggers and co-exist with a dry nose, so nose-blowing
+  wouldn't really prevent them, nor is nose-blowing needed after the
+  sneeze for cleanup. However, during a respiratory infection, the
+  situation is more mixed, with many of the sneezes happening at least
+  partly as a result of not having blown the nose recently, and many
+  sneezes needing post-sneeze cleanup.
+
+* My rate of breathing (number of breaths per minute) was a little
+  higher, but not a lot higher, than usual, during peak congestion.
