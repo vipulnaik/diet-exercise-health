@@ -565,10 +565,21 @@ minutes after I was done with laundry, in the couple of hours before
 going to sleep, and I didn't even need to blow my nose immediately
 before going to sleep.
 
+There was a turmeric confounder with the first meal: a little bit of
+powder leaked from one of the turmeric capsules when I ingested it, so
+some turmeric powder stuck in my throat and caused a bit of
+irritation. This could in theory cause a temporary increase in
+soreness, nose-blowing, and sneezing (it could also have the opposite
+effect of speeding up recovery, though I doubt that, since turmeric's
+anti-inflammatory effects operate primarily systemically rather than
+through local residues). I did experience a few turmeric-heavy burps
+after the meal. However, any effect this might have had on the
+frequency of sneezing and nose-blowing was lost in the overall trend.
+
 ### Sunday 2026-11-29: significant improvement, continued skipping of outdoor trips
 
-It was raining on this day, so continued skiping of outdoor trips made
-sense. I anyway had a lot of personal chores to do indoors.
+It was raining on this day, so continued skipping of outdoor trips
+made sense. I anyway had a lot of personal chores to do indoors.
 
 #### Supplement changes
 
@@ -614,6 +625,44 @@ A few hours after waking up, I recorded a dry nose (with dried mucus)
 for the first time since 2026-11-25. Normally, my nose runs dry most
 of the time and only occasionally needs nose-blowing, so this is a
 return to normal.
+
+Later in the afternoon, my nose transitioned to running wet again. My
+nose-blowing frequency, however, stayed low, at about once every 2 to
+5 hours.
+
+There was a turmeric confounder similar to the previous day: both the
+turmeric capsules I took with my first meal leaked a small amount of
+powder, which could lead to more sore throat and sneezing. However,
+any effect this had was small and didn't show up in the nose-blowing
+frequency. I didn't sneeze at all.
+
+### Monday 2026-11-30: declared functional return to normalcy
+
+On Monday 2026-11-30, I returned to normalcy in terms of all
+deliberate practices and decision-making, even though it would still
+likely take a few more days for nose-blowing frequency to return to
+normal.
+
+In particular:
+
+* I was no longer making dietary adjustments for health reasons,
+  although the one dietary adjustment (sauerkraut pause) had already
+  ended the previous day.
+
+* I ended my extra supplement regime (extra n-acetylcysteine (NAC),
+  turmeric, and Vitamin C). My NAC dose returned to 1 capsule per day,
+  and I stopped taking supplemental turmeric and Vitamin C (I continue
+  to get both from diet).
+
+* For exercise, I expect to record any skipping or performance
+  deviation 2026-11-30 onward directly in the [2026 exercise
+  tracker](2026-exercise-tracker.md) rather than in this document.
+
+* I stopped recording progression by day going forward. The plan is to
+  report statistics on the frequency by day of sneezing and nose
+  blowing as well as facial tissue pack turnover for the entire period
+  (including the next one or two weeks), likely as part of a wrap-up
+  after a few weeks.
 
 ## Diagnosis: likely common cold
 
@@ -784,11 +833,29 @@ hypotheses.
   flow in other things and make the nominally worked-upon task seem to
   take longer.
 
+* Both as a result of direct time sunk for the above two reasons, and
+  as a result of deliberate deferral of store trips to avoid passing
+  the infection, I might build a backlog of cyclic personal chores,
+  leading to a crunch once things clear enough for me to be able to do
+  them. This might result in very long days immediately post-recovery,
+  which isn't ideal. Getting through as many at-home cyclic personal
+  chores as I can, and avoiding taking on other commitments, until not
+  just the recovery from sickness but the chores backlog catch-up, is
+  ideal.
+
 ### Secondary effects (physical comfort)
 
 * Frequent handwashing after nose-blowing can take its toll on
   hands. More frequent vaseline hydrating lotion application, even
   outside the default triggers I use, can help compensate.
+
+  One area to pay particular attention to with vaseline hydrating
+  lotion application (and perhaps also a good area to additionally
+  apply Jergens cream) is the dorsal thenar eminence. This is
+  relatively more affected by frequent handwashing than the finger
+  joints, and it's also easy to miss in moisturizer application
+  because most of my experience with fissures is at the dorsal finger
+  joints.
 
 ### Secondary effects (stocks) and implications
 
