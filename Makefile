@@ -24,10 +24,12 @@ read_medical: read_medical_metadata read_medical_data verify_medical_data
 reset_medical_metadata:
 	mysql $(MYSQL_ARGS) $(DATABASE) -e "drop table if exists length_measurement_types;"
 	mysql $(MYSQL_ARGS) $(DATABASE) -e "drop table if exists tests;"
+	mysql $(MYSQL_ARGS) $(DATABASE) -e "drop table if exists test_sample_types;"
 
 .PHONY: read_medical_metadata
 read_medical_metadata:
 	mysql $(MYSQL_ARGS) $(DATABASE) < sql/length_measurement_types.sql
+	mysql $(MYSQL_ARGS) $(DATABASE) < sql/test_sample_types.sql
 	mysql $(MYSQL_ARGS) $(DATABASE) < sql/tests.sql
 
 .PHONY: reset_medical_data

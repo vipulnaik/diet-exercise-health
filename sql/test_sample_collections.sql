@@ -1,12 +1,13 @@
 create table test_sample_collections(
   collection_slug varchar(255) primary key not null,
   collection_date date,
-  sample_type enum('Blood','Stool','Urine','Breath','Saliva','DEXA'),
+  sample_type varchar(255),
   fasting boolean,
   collection_lab varchar(255),
   requester varchar(255),
   notes varchar(2000),
-  report_filename varchar(255)
+  report_filename varchar(255),
+  constraint sample_type_exists_for_collection foreign key (sample_type) references test_sample_types(type_name)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 
 insert into test_sample_collections(collection_slug, collection_date, sample_type, fasting, collection_lab, requester, notes, report_filename) values
