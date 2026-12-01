@@ -1334,12 +1334,25 @@ On Tuesday 2026-11-24, I skipped all exercises in order to fit in a
 Trader Joe's trip in the early afternoon (so that I got stocked up
 before rain later in the evening) and meal prep in the evening.
 
-## 2026-11-25 onward: reduced and skipped exercises on light of respiratory infection
+## 2026-11-25 to 2026-11-29: reduced and skipped exercises on light of respiratory infection
 
-Starting Wednesday 2026-11-25, I deviated from my normal exercise
-routine, skipping exercises on some days, reducing my indoor jogging
-duration on others, and skipping strength exercises on most days. My
-performance on some hand gripper exercises and some reduced support
-standing exercises also declined, while others were unaffected. More
-details are in the
+Starting Wednesday 2026-11-25 and until Sunday 2026-11-29, I deviated
+from my normal exercise routine, skipping exercises on some days,
+reducing my indoor jogging duration on others, and skipping strength
+exercises on most days. My performance on some hand gripper exercises
+and some reduced support standing exercises also declined, while
+others were unaffected. More details are in the
 [document](2026-11-23-onward-respiratory-infection-likely-common-cold.md).
+
+Although some aftereffects are expected to contribute to reduced
+performance for a few days 2026-11-30 onward, I am no longer
+deliberately skipping exercises 2026-11-30 onward for reasons tied to
+the infection, and any significantly reduced performance 2026-11-30
+onward will be documented in this exercise tracker.
+
+## 2026-11-30: skipped all exercises
+
+On Monday 2026-11-30, I skipped all exercises to fit in a Berkeley
+Bowl trip as well as post-meal cleanup for the Sunday 2026-11-29
+potatoes prep, both of which I needed to complete before my first
+meal.
