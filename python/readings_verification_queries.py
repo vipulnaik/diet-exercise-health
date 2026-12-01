@@ -17,7 +17,9 @@ queries = [
     # Breath counts
     "select * from breath_counts where measurement_date > curdate();",
 
-    "select *, ((60 * breath_count) / time_period_in_seconds) as respiratory_rate from breath_counts where activity_mode != 'jogging' and not ((60 * breath_count) / time_period_in_seconds) between 8 and 12;",
+    "select *, ((60 * breath_count) / time_period_in_seconds) as respiratory_rate from breath_counts where activity_mode in ('sitting on bed','sitting on chair') and not ((60 * breath_count) / time_period_in_seconds) between 5 and 11;",
+
+    "select *, ((60 * breath_count) / time_period_in_seconds) as respiratory_rate from breath_counts where activity_mode in ('standing still','standing with light movement','walking') and not ((60 * breath_count) / time_period_in_seconds) between 8 and 12;",
 
     "select *, ((60 * breath_count) / time_period_in_seconds) as respiratory_rate from breath_counts where activity_mode = 'jogging' and not ((60 * breath_count) / time_period_in_seconds) between 11 and 17;",
 
