@@ -1,16 +1,16 @@
 create table tests(
-  `test_slug` varchar(255) primary key not null,
-  `sample_type` enum('Blood','Stool','Urine','Breath','Saliva','DEXA'),
-  `fasting_required` boolean,
-  `recommended_for_acute_issues` boolean,
-  `labcorp_url` varchar(255),
-  `quest_diagnostics_url` varchar(255),
-  `request_a_test_url` varchar(255),
-  `typical_units` varchar(255),
-  `reference_interval_low_end` float,
-  `reference_interval_high_end` float,
-  `test_notes` varchar(2000),
-  `trajectory_notes` varchar(2000)
+  test_slug varchar(255) primary key not null,
+  sample_type enum('Blood','Stool','Urine','Breath','Saliva','DEXA'),
+  fasting_required boolean,
+  recommended_for_acute_issues boolean,
+  labcorp_url varchar(255),
+  quest_diagnostics_url varchar(255),
+  request_a_test_url varchar(255),
+  typical_units varchar(255),
+  reference_interval_low_end float,
+  reference_interval_high_end float,
+  test_notes varchar(2000),
+  trajectory_notes varchar(2000)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 
 insert into tests(test_slug, sample_type, fasting_required, recommended_for_acute_issues, labcorp_url, quest_diagnostics_url, request_a_test_url, typical_units, reference_interval_low_end, reference_interval_high_end, test_notes, trajectory_notes) values

@@ -1,13 +1,13 @@
 create table test_results(
-  `collection` varchar(255),
-  `test` varchar(255),
-  `units` varchar(255),
-  `reference_interval_low_end` float,
-  `reference_interval_high_end` float,
-  `measured_value` float,
-  `diagnosis` varchar(255),
-  `notes` varchar(2000),
-  unique key ct (`collection`, `test`),
+  collection varchar(255),
+  test varchar(255),
+  units varchar(255),
+  reference_interval_low_end float,
+  reference_interval_high_end float,
+  measured_value float,
+  diagnosis varchar(255),
+  notes varchar(2000),
+  unique key ct (collection, test),
   constraint collection_exists foreign key (collection) references test_sample_collections(collection_slug)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 

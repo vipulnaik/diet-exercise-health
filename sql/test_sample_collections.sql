@@ -1,12 +1,12 @@
 create table test_sample_collections(
-  `collection_slug` varchar(255) primary key not null,
-  `collection_date` date,
-  `sample_type` enum('Blood','Stool','Urine','Breath','Saliva','DEXA'),
-  `fasting` boolean,
-  `collection_lab` varchar(255),
-  `requester` varchar(255),
-  `notes` varchar(2000),
-  `report_filename` varchar(255)
+  collection_slug varchar(255) primary key not null,
+  collection_date date,
+  sample_type enum('Blood','Stool','Urine','Breath','Saliva','DEXA'),
+  fasting boolean,
+  collection_lab varchar(255),
+  requester varchar(255),
+  notes varchar(2000),
+  report_filename varchar(255)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 
 insert into test_sample_collections(collection_slug, collection_date, sample_type, fasting, collection_lab, requester, notes, report_filename) values
