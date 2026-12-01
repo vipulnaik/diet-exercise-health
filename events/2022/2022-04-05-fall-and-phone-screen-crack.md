@@ -70,8 +70,10 @@ down even further to 98.0.
 
 ### COVID-19 antigen test
 
-In the evening of 2022-04-06, I used a [COVID-19 antigen test from
-iHealth](https://www.amazon.com/dp/B09KZ6TBNY/), using the guidance
+At 9:55 AM, I placed an order for a [COVID-19 rapid at-home nasal swab
+antigen test from iHealth](https://www.amazon.com/dp/B09KZ6TBNY/). The
+order got delivered the same evening at around 6:30 PM. Shortly after
+it was delivered, I took the test using the guidance
 [here](https://www.youtube.com/watch?v=qBt_H4Gc-rU). The test came out
 negative.
 
