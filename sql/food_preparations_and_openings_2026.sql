@@ -1302,7 +1302,7 @@ insert into food_preparations_and_openings(preparation_or_opening_date, food_typ
   ('2026-11-15','Beefsteak tomato',6,2,'2026-11-21',2), /* used 6 of 7 from new batch (no old batch); 1 remaining from new batch */
   /* new bottle/packet openings as the old ones finished */
   ('2026-11-15','Trader Giotto''s Olive Oil',1,2,null,null), /* opened with 2026-11-15 eggplant meal prep (the old bottle was already finished) */
-  ('2026-11-16','TJ Sauerkraut',1,1,null,null),
+  ('2026-11-16','TJ Sauerkraut',1,1,'2026-12-01',1),
   /* 2026-11-17 rice prep (first meal) (added turmeric, cumin, salt) */
   ('2026-11-17','Lundberg Sustainable California White Basmati Rice',1,1,'2026-11-20',1),
   /* new bottle/packet openings as the old ones finished */
@@ -1355,5 +1355,6 @@ insert into food_preparations_and_openings(preparation_or_opening_date, food_typ
   ('2026-11-29','Beefsteak tomato',5,2,null,null), /* 1 from old batch (finishing old batch), 4 of 7 from new batch, 3 remaining in new batch */
   /* new bottle/packet openings as the old ones finished */
   ('2026-11-29','TJ Walnuts',1,2,null,null),
-  ('2026-11-30','Kite Hill Greek Style Plant-Based Yogurt',1,1,null,null);
+  ('2026-11-30','Kite Hill Greek Style Plant-Based Yogurt',1,1,'2026-12-01',1),
+  ('2026-12-01','TJ Sauerkraut',1,1,null,null);
   /* Double-check the date and meal index before committing */
