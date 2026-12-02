@@ -1356,3 +1356,13 @@ On Monday 2026-11-30, I skipped all exercises to fit in a Berkeley
 Bowl trip as well as post-meal cleanup for the Sunday 2026-11-29
 potatoes prep, both of which I needed to complete before my first
 meal.
+
+## 2026-12-01: skipped strength exercises
+
+On Tuesday 2026-12-01, I did hand gripper exercises and indoor jogging
+as usual; for the first time in a while, my indoor jogging duration
+was within range, albeit at the lower end (30 minutes compared to a
+range of 30 to 40 minutes). I still skipped strength exercises both
+due to general fatigue and a desire to conserve energy, and to
+conserve time and move my schedule back to normal after schedule
+disruptions tied partly to the recent respiratory infection.
