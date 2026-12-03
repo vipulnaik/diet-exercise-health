@@ -929,4 +929,9 @@ incidents or healthy baselines might give actionable insights:
   sneezes needing post-sneeze cleanup.
 
 * My rate of breathing (number of breaths per minute) was a little
-  higher, but not a lot higher, than usual, during peak congestion.
+  higher, but not a lot higher, than usual, during peak congestion. I
+  took one breath count measurement on 2026-11-27, during peak
+  congestion; details of that measurement as well as other
+  measurements are [here](../../sql/breath_counts.sql); the calculated
+  breathing rate was about 1 or 2 breaths per minute more than the
+  typical value under similar conditions.
