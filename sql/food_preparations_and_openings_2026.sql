@@ -1340,7 +1340,7 @@ insert into food_preparations_and_openings(preparation_or_opening_date, food_typ
   /* 2026-11-25 rice prep (first meal) (added turmeric, cumin, salt) */
   ('2026-11-25','Lundberg Sustainable California White Basmati Rice',1,1,'2026-11-28',2),
   /* new bottle/packet openings as the old ones finished */
-  ('2026-11-25','TJ Almond Milk',1,1,null,null),
+  ('2026-11-25','TJ Almond Milk',1,1,'2026-12-01',2),
   ('2026-11-25','TJ Walnuts',1,2,'2026-11-29',2),
   ('2026-11-25','Kite Hill Greek Style Plant-Based Yogurt',1,2,'2026-11-28',1), /* consumption spread out more than usual so I can delay the next purchase given my respiratory infection that makes me want to avoid going into stores for the time being */
   ('2026-11-26','Ezekiel Sprouted Flourless Tortillas',1,2,'2026-11-28',1), /* a small piece was left over and added to eggplant meal prep to finish in the next meal */
@@ -1356,5 +1356,8 @@ insert into food_preparations_and_openings(preparation_or_opening_date, food_typ
   /* new bottle/packet openings as the old ones finished */
   ('2026-11-29','TJ Walnuts',1,2,null,null),
   ('2026-11-30','Kite Hill Greek Style Plant-Based Yogurt',1,1,'2026-12-01',1),
-  ('2026-12-01','TJ Sauerkraut',1,1,null,null);
+  ('2026-12-01','TJ Sauerkraut',1,1,null,null),
+  ('2026-12-01','TJ Almond Milk',1,2,null,null),
+  ('2026-12-01','Ezekiel Sprouted Flourless Tortillas',1,2,null,null),
+  ('2026-12-01','Kite Hill Greek Style Plant-Based Yogurt',1,2,null,null);
   /* Double-check the date and meal index before committing */
