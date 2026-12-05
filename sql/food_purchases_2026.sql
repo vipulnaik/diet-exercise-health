@@ -798,7 +798,11 @@ insert into food_purchases(purchase_date, food_type, quantity, number_of_meals_c
   ('2026-12-01','TJ Carrots',1,1),
   ('2026-12-01','TJ Roasted Seaweed',1,1),
   ('2026-12-01','TJ Kale',1,1),
-  ('2026-12-01','TJ Walnuts',3,1);
+  ('2026-12-01','TJ Walnuts',3,1),
+  /* 2026-12-02 (Wednesday) Berkeley Bowl; total cost $52.22; checkout at 2:52 PM; paid by credit card; measured as 7 items, of which 4 were Seventh Generation dish soap bottles, so 3 food items, but that's because they were charged by weight rather than by count; by count there were 15 items */
+  ('2026-12-02','Green bell pepper',4,0), /* 2.03 lb */
+  ('2026-12-02','Red bell pepper',2,0), /* 1.28 lb */
+  ('2026-12-02','Beefsteak tomato',9,0); /* 5.82 lb ("hot house tomatoes") */
   /* after entering a batch of data for a purchase:
   (a) eyeball for correct format
   (b) double-check date and C-s search to confirm correctness
