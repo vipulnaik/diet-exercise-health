@@ -1347,7 +1347,7 @@ insert into food_preparations_and_openings(preparation_or_opening_date, food_typ
   ('2026-11-26','TJ Roasted Seaweed',1,2,null,null),
   ('2026-11-27','TJ Miso Ginger Broth',1,2,null,null),
   /* 2026-11-29 rice prep (first meal) (added turmeric, cumin, salt) */
-  ('2026-11-29','Lundberg Sustainable California White Basmati Rice',1,1,null,null),
+  ('2026-11-29','Lundberg Sustainable California White Basmati Rice',1,1,'2026-12-02',1),
   /* 2026-11-29 potatoes prep (second meal) (NO KALE as I could not make a Trader Joe's trip due to infection in prior days) (added olive oil, turmeric, cumin, cinnamon, cayenne pepper, and salt) */
   ('2026-11-29','Gold potatoes 5 lb',0.625,2,null,null), /* 2 remaining loose potatoes from earlier purchase and then the rest taken from the 5 lbs pack purchased the preceding day */
   -- MISSING KALE LINE HERE
