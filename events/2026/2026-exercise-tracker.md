@@ -1366,3 +1366,30 @@ range of 30 to 40 minutes). I still skipped strength exercises both
 due to general fatigue and a desire to conserve energy, and to
 conserve time and move my schedule back to normal after schedule
 disruptions tied partly to the recent respiratory infection.
+
+## 2026-12-02: skipped all exercises
+
+On Wednesday 2026-12-02, I skipped all exercises because there was a
+lot to cram in the day in terms of cyclic personal chores (Berkeley
+Bowl trip, sorting laundry from a few days ago, eggplant meal
+prep). In fact, I was initially thinking of doing another round of
+laundry later in the day, but ultimately had to scrap that plan due to
+not being able to fit it in despite skipping all exercises.
+
+## 2026-12-03: skipped strength exercises
+
+On Thursday 2026-12-03, I did hand gripper exercises and indoor
+jogging but skipped strength exercises. This was to conserve both time
+and energy.
+
+## 2026-12-04: skipped jogging and strength exercises
+
+On Friday 2026-12-04, I skipped jogging and strength exercises. I did
+hand gripper exercises as usual. I had been planning to do indoor
+jogging, but some software updates and installation work ended up
+dragging on longer than anticipated, and it was more important to me
+to not delay my meal too long, so I skipped jogging (and hence also
+strength exercises that follow jogging). A proximal reason for the
+time squeeze was that I ended up sleeping much longer than usual,
+which might partly have been because it was very cold and partly
+because of a slight backlog from the past few days.
