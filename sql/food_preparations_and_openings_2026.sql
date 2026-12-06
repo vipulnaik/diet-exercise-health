@@ -1374,5 +1374,6 @@ insert into food_preparations_and_openings(preparation_or_opening_date, food_typ
   /* new bottle/packet openings as the old ones finished */
   ('2026-12-03','TJ Walnuts',1,1,null,null),
   ('2026-12-03','Kite Hill Greek Style Plant-Based Yogurt',1,1,'2026-12-04',2),
-  ('2026-12-04','Ezekiel Sprouted Flourless Tortillas',1,2,null,null);
+  ('2026-12-04','Ezekiel Sprouted Flourless Tortillas',1,2,null,null),
+  ('2026-12-05','Kite Hill Greek Style Plant-Based Yogurt',1,1,null,null);
   /* Double-check the date and meal index before committing */
