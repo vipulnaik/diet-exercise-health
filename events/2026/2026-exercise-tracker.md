@@ -1393,3 +1393,14 @@ strength exercises that follow jogging). A proximal reason for the
 time squeeze was that I ended up sleeping much longer than usual,
 which might partly have been because it was very cold and partly
 because of a slight backlog from the past few days.
+
+## 2026-12-06: skipped second half of strength exercises
+
+On Sunday 2026-12-06, I did dumb bell strength exercises after a while
+(the last execution was on 2026-11-18; the gap in between was due to a
+mix of lower energy levels due to the respiratory infection and time
+constraints). I only did the first half of the exercises (all the
+three exercises on dumb bells rated 5 lb, 8 lb, and 10 lb) and skipped
+the second half (20 lb dumb bells, kettlebell, and push-ups). This was
+both to conserve time and make my ramp-up back to full strength
+exercises gradual.
