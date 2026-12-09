@@ -1404,3 +1404,8 @@ three exercises on dumb bells rated 5 lb, 8 lb, and 10 lb) and skipped
 the second half (20 lb dumb bells, kettlebell, and push-ups). This was
 both to conserve time and make my ramp-up back to full strength
 exercises gradual.
+
+## 2026-12-08: skipped all exercises
+
+On Tuesday 2026-12-08, I skipped all exercises. This was in order to
+fit in a Trader Joe's trip and potatoes prep along with day job tasks.
