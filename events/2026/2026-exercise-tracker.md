@@ -1409,3 +1409,13 @@ exercises gradual.
 
 On Tuesday 2026-12-08, I skipped all exercises. This was in order to
 fit in a Trader Joe's trip and potatoes prep along with day job tasks.
+
+## 2026-12-09: intermittent at-home jogging and skipped other exercises
+
+On Wednesday 2026-12-09, I skipped hand gripper exercises, initially
+with the intent of deferring them to later. For at-home jogging, I
+tried doing them along with software installation and setup work, and
+I ended up jogging on the order of about 20 minutes over a period of
+an hour. Since I wanted to wrap up the loose threads from the
+installation work, I ended up also skipping strength exercises that I
+would normally do after jogging.
