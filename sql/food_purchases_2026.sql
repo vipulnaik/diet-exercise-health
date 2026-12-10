@@ -802,7 +802,16 @@ insert into food_purchases(purchase_date, food_type, quantity, number_of_meals_c
   /* 2026-12-02 (Wednesday) Berkeley Bowl; total cost $52.22; checkout at 2:52 PM; paid by credit card; measured as 7 items, of which 4 were Seventh Generation dish soap bottles, so 3 food items, but that's because they were charged by weight rather than by count; by count there were 15 items */
   ('2026-12-02','Green bell pepper',4,0), /* 2.03 lb */
   ('2026-12-02','Red bell pepper',2,0), /* 1.28 lb */
-  ('2026-12-02','Beefsteak tomato',9,0); /* 5.82 lb ("hot house tomatoes") */
+  ('2026-12-02','Beefsteak tomato',9,0), /* 5.82 lb ("hot house tomatoes") */
+  /* 2026-12-08 ((Tuesday) Trader Joe's; total cost $36.16; checkout at 4:30 PM; paid by debit card; 14 items in transaction */
+  ('2026-12-08','TJ Almond Milk',1,0),
+  ('2026-12-08','Ezekiel Sprouted Flourless Tortillas',3,0),
+  ('2026-12-08','Beefsteak tomato',5,0), /* organic and larger than usual */
+  ('2026-12-08','Gold potatoes 5 lb',1,0),
+  ('2026-12-08','TJ Miso Ginger Broth',1,0),
+  ('2026-12-08','TJ Petite Peas',1,0),
+  ('2026-12-08','TJ Roasted Seaweed',1,0),
+  ('2026-12-08','TJ Kale',1,0);
   /* after entering a batch of data for a purchase:
   (a) eyeball for correct format
   (b) double-check date and C-s search to confirm correctness
