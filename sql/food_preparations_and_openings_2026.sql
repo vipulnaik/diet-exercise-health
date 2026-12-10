@@ -1390,6 +1390,7 @@ insert into food_preparations_and_openings(preparation_or_opening_date, food_typ
   ('2026-12-08','TJ Petite Peas',0.5,2,null,null),
   ('2026-12-08','Beefsteak tomato',3,2,null,null), /* 2 from old batch, 1 discarded from old batch due to spoilage, 1 from new batch, 4 remaining in new batch */
   /* new bottle/packet openings as the old ones finished */
-  ('2026-12-08','Kite Hill Greek Style Plant-Based Yogurt',1,2,null,null),
-  ('2026-12-09','TJ Almond Milk',1,1,null,null);
+  ('2026-12-08','Kite Hill Greek Style Plant-Based Yogurt',1,2,'2026-12-09',2),
+  ('2026-12-09','TJ Almond Milk',1,1,null,null),
+  ('2026-12-09','Ezekiel Sprouted Flourless Tortillas',1,2,null,null);
   /* Double-check the date and meal index before committing */
