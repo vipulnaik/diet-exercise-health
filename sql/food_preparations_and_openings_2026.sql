@@ -1361,12 +1361,12 @@ insert into food_preparations_and_openings(preparation_or_opening_date, food_typ
   ('2026-12-01','Ezekiel Sprouted Flourless Tortillas',1,2,'2026-12-02',2),
   ('2026-12-01','Kite Hill Greek Style Plant-Based Yogurt',1,2,'2026-12-03',1),
   /* 2026-12-02 eggplant meal prep (second meal) (added olive oil, turmeric, cumin, cinnamon, cayenne pepper, and salt) */
-  ('2026-12-02','Eggplant',1,2,null,null),
-  ('2026-12-02','TJ Kale',1,2,null,null),
-  ('2026-12-02','TJ Carrots',1,2,null,null),
-  ('2026-12-02','Green bell pepper',4,2,null,null),
-  ('2026-12-02','Red bell pepper',2,2,null,null),
-  ('2026-12-02','Beefsteak tomato',6,2,null,null), /* 6 from new batch (no old batch); 3 remaining in new batch */
+  ('2026-12-02','Eggplant',1,2,'2026-12-08',2),
+  ('2026-12-02','TJ Kale',1,2,'2026-12-08',2),
+  ('2026-12-02','TJ Carrots',1,2,'2026-12-08',2),
+  ('2026-12-02','Green bell pepper',4,2,'2026-12-08',2),
+  ('2026-12-02','Red bell pepper',2,2,'2026-12-08',2),
+  ('2026-12-02','Beefsteak tomato',6,2,'2026-12-08',2), /* 6 from new batch (no old batch); 3 remaining in new batch */
   /* new bottle/packet openings as the old ones finished */
   ('2026-12-02','Ezekiel Sprouted Flourless Tortillas',1,2,'2026-12-04',1),
   /* 2026-12-03 rice prep (first meal) (added turmeric, cumin, salt) */
@@ -1381,7 +1381,14 @@ insert into food_preparations_and_openings(preparation_or_opening_date, food_typ
   /* 2026-12-07 rice prep (first meal) (added turmeric, cumin, salt) */
   ('2026-12-07','Lundberg Sustainable California White Basmati Rice',1,1,null,null),
   /* new bottle/packet openings as the old ones finished */
-  ('2026-12-07','Kite Hill Greek Style Plant-Based Yogurt',1,1,null,null),
+  ('2026-12-07','Kite Hill Greek Style Plant-Based Yogurt',1,1,'2026-12-08',2),
   ('2026-12-07','TJ Walnuts',1,2,null,null),
-  ('2026-12-08','Ezekiel Sprouted Flourless Tortillas',1,1,null,null);
+  ('2026-12-08','Ezekiel Sprouted Flourless Tortillas',1,1,null,null),
+  /* 2026-12-08 potatoes prep (second meal) (added olive oil, turmeric, cumin, cinnamon, cayenne pepper, and salt) */
+  ('2026-12-08','Gold potatoes 5 lb',0.5625,2,null,null), /* 2 remaining potatoes from old sack, used a little less than half of new sack */
+  ('2026-12-08','TJ Kale',1,2,null,null),
+  ('2026-12-08','TJ Petite Peas',0.5,2,null,null),
+  ('2026-12-08','Beefsteak tomato',3,2,null,null), /* 2 from old batch, 1 discarded from old batch due to spoilage, 1 from new batch, 4 remaining in new batch */
+  /* new bottle/packet openings as the old ones finished */
+  ('2026-12-08','Kite Hill Greek Style Plant-Based Yogurt',1,2,null,null);
   /* Double-check the date and meal index before committing */
