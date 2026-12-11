@@ -15,8 +15,9 @@ queries = [
     create temporary table vaccine_administrations_with_next as
     select vaccine_administrations.vaccine,
     vaccine_administrations.administration_date,
-    min(vaccine_administrations_copy.administration_date) as next_administration_date,
-    datediff(min(vaccine_administrations_copy.administration_date), vaccine_administrations.administration_date) as days_to_next_administration
+    -- Workaround for mysql bug (seen in 9.7.4, not sure when it was introduced) where taking min on a date set that only includes nulls gives error about incorrect date '0000-00-00'; the count(distinct _) makes sure the min only gets taken when there are things in the list
+    case when count(distinct vaccine_administrations_copy.administration_date) > 0 then min(vaccine_administrations_copy.administration_date) else null end as next_administration_date,
+    min(datediff(vaccine_administrations_copy.administration_date, vaccine_administrations.administration_date)) as days_to_next_administration
     from vaccine_administrations left join vaccine_administrations_copy
     on vaccine_administrations.vaccine = vaccine_administrations_copy.vaccine
     and vaccine_administrations.administration_date < vaccine_administrations_copy.administration_date
