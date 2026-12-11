@@ -1419,3 +1419,12 @@ I ended up jogging on the order of about 20 minutes over a period of
 an hour. Since I wanted to wrap up the loose threads from the
 installation work, I ended up also skipping strength exercises that I
 would normally do after jogging.
+
+## 2026-12-10: skipped jogging and strength exercises
+
+On Thursday 2026-12-10, I skipped jogging and strength exercises. This
+was because software installation and setup work ended up stretching
+longer than anticipated, and I decided to continue it to its logical
+conclusion so as to adhere to my planned completion timeline. I did do
+hand gripper exercises as I was able to fit them in in small
+interludes during the software installation and setup work.
