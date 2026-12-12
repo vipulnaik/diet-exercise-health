@@ -803,7 +803,7 @@ insert into food_purchases(purchase_date, food_type, quantity, number_of_meals_c
   ('2026-12-02','Green bell pepper',4,0), /* 2.03 lb */
   ('2026-12-02','Red bell pepper',2,0), /* 1.28 lb */
   ('2026-12-02','Beefsteak tomato',9,0), /* 5.82 lb ("hot house tomatoes") */
-  /* 2026-12-08 ((Tuesday) Trader Joe's; total cost $36.16; checkout at 4:30 PM; paid by debit card; 14 items in transaction */
+  /* 2026-12-08 (Tuesday) Trader Joe's; total cost $36.16; checkout at 4:30 PM; paid by debit card; 14 items in transaction */
   ('2026-12-08','TJ Almond Milk',1,0),
   ('2026-12-08','Ezekiel Sprouted Flourless Tortillas',3,0),
   ('2026-12-08','Beefsteak tomato',5,0), /* organic and larger than usual */
