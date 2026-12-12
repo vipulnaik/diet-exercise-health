@@ -811,7 +811,11 @@ insert into food_purchases(purchase_date, food_type, quantity, number_of_meals_c
   ('2026-12-08','TJ Miso Ginger Broth',1,0),
   ('2026-12-08','TJ Petite Peas',1,0),
   ('2026-12-08','TJ Roasted Seaweed',1,0),
-  ('2026-12-08','TJ Kale',1,0);
+  ('2026-12-08','TJ Kale',1,0),
+  /* 2026-12-11 (Friday) Berkeley Bowl; total cost $99.87; checkout at 2:28 PM; paid by debit card; 17 items in transaction of which 5 were Seventh Generation dish soap bottles so 12 food items */
+  ('2026-12-11','Lundberg Sustainable California White Jasmine Rice',2,0),
+  ('2026-12-11','Lundberg Sustainable California White Basmati Rice',2,0),
+  ('2026-12-11','Kite Hill Greek Style Plant-Based Yogurt',8,0);
   /* after entering a batch of data for a purchase:
   (a) eyeball for correct format
   (b) double-check date and C-s search to confirm correctness
