@@ -1234,7 +1234,7 @@ insert into food_preparations_and_openings(preparation_or_opening_date, food_typ
   ('2026-10-30','Red bell pepper',2,1,'2026-11-05',1),
   ('2026-10-30','Beefsteak tomato',4,1,'2026-11-05',1), /* used 4 of 8 from new batch (no old batch); 4 remaining from new batch; bigger tomatoes than usual, hence I needed fewer of them to fill the pot */
   /* new bottle/packet openings as the old ones finished */
-  ('2026-10-30','TJ Turmeric',1,1,null,null), /* opened with 2026-10-30 eggplant meal prep */
+  ('2026-10-30','TJ Turmeric',1,1,'2026-12-08',2), /* opened with 2026-10-30 eggplant meal prep, finished with 2026-12-08 potatoes prep (didn't open new bottle for that prep) */
   ('2026-10-30','TJ Almond Milk',1,1,'2026-11-05',2),
   ('2026-10-30','Kite Hill Greek Style Plant-Based Yogurt',1,2,'2026-11-02',1),
   /* 2026-10-31 rice prep (first meal) (added turmeric, cumin, salt) */
@@ -1393,5 +1393,9 @@ insert into food_preparations_and_openings(preparation_or_opening_date, food_typ
   ('2026-12-08','Kite Hill Greek Style Plant-Based Yogurt',1,2,'2026-12-09',2),
   ('2026-12-09','TJ Almond Milk',1,1,null,null),
   ('2026-12-09','Ezekiel Sprouted Flourless Tortillas',1,2,null,null),
-  ('2026-12-10','Kite Hill Greek Style Plant-Based Yogurt',1,1,null,null);
+  ('2026-12-10','Kite Hill Greek Style Plant-Based Yogurt',1,1,null,null),
+  /* 2026-12-11 rice prep (first meal) (added turmeric, cumin, salt) */
+  ('2026-12-11','Lundberg Sustainable California White Jasmine Rice',1,1,null,null),
+  /* new bottle/packet openings as the old ones finished */
+  ('2026-12-11','TJ Turmeric',1,1,null,null); /* opened with 2026-12-11 rice prep (old bottle already finished) */
   /* Double-check the date and meal index before committing */
