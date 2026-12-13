@@ -1356,7 +1356,7 @@ insert into food_preparations_and_openings(preparation_or_opening_date, food_typ
   /* new bottle/packet openings as the old ones finished */
   ('2026-11-29','TJ Walnuts',1,2,'2026-12-03',1),
   ('2026-11-30','Kite Hill Greek Style Plant-Based Yogurt',1,1,'2026-12-01',1),
-  ('2026-12-01','TJ Sauerkraut',1,1,null,null),
+  ('2026-12-01','TJ Sauerkraut',1,1,'2026-12-12',1),
   ('2026-12-01','TJ Almond Milk',1,2,'2026-12-09',1),
   ('2026-12-01','Ezekiel Sprouted Flourless Tortillas',1,2,'2026-12-02',2),
   ('2026-12-01','Kite Hill Greek Style Plant-Based Yogurt',1,2,'2026-12-03',1),
@@ -1382,7 +1382,7 @@ insert into food_preparations_and_openings(preparation_or_opening_date, food_typ
   ('2026-12-07','Lundberg Sustainable California White Basmati Rice',1,1,'2026-12-11',1),
   /* new bottle/packet openings as the old ones finished */
   ('2026-12-07','Kite Hill Greek Style Plant-Based Yogurt',1,1,'2026-12-08',2),
-  ('2026-12-07','TJ Walnuts',1,2,null,null),
+  ('2026-12-07','TJ Walnuts',1,2,'2026-12-12',1),
   ('2026-12-08','Ezekiel Sprouted Flourless Tortillas',1,1,'2026-12-09',1),
   /* 2026-12-08 potatoes prep (second meal) (added olive oil, turmeric, cumin, cinnamon, cayenne pepper, and salt) */
   ('2026-12-08','Gold potatoes 5 lb',0.5625,2,null,null), /* 2 remaining potatoes from old sack, used a little less than half of new sack */
@@ -1399,5 +1399,6 @@ insert into food_preparations_and_openings(preparation_or_opening_date, food_typ
   /* new bottle/packet openings as the old ones finished */
   ('2026-12-11','TJ Turmeric',1,1,null,null), /* opened with 2026-12-11 rice prep (old bottle already finished) */
   ('2026-12-11','Ezekiel Sprouted Flourless Tortillas',1,2,null,null),
-  ('2026-12-11','Kite Hill Greek Style Plant-Based Yogurt',1,2,null,null);
+  ('2026-12-11','Kite Hill Greek Style Plant-Based Yogurt',1,2,null,null),
+  ('2026-12-12','TJ Walnuts',1,1,null,null);
   /* Double-check the date and meal index before committing */

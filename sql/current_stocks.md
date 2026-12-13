@@ -34,9 +34,9 @@
 | TJ Miso Ginger Broth                               |                            2.0000 |                                    1.0000 |
 | TJ Petite Peas                                     |                            1.5000 |                                    0.5000 |
 | TJ Roasted Seaweed                                 |                            2.0000 |                                    1.0000 |
-| TJ Sauerkraut                                      |                            2.0000 |                                    1.0000 |
+| TJ Sauerkraut                                      |                            2.0000 |                                    0.0000 |
 | TJ Turmeric                                        |                            3.0000 |                                    1.0000 |
-| TJ Walnuts                                         |                            7.0000 |                                    1.0000 |
+| TJ Walnuts                                         |                            6.0000 |                                    1.0000 |
 | TJ Whole Wheat Pita Bread                          |                            0.0000 |                                    0.0000 |
 | Trader Giotto's Olive Oil                          |                            3.0000 |                                    1.0000 |
 | Udupi Palace spinach masala dosa                   |                            0.0000 |                                    0.0000 |
