@@ -1428,3 +1428,10 @@ longer than anticipated, and I decided to continue it to its logical
 conclusion so as to adhere to my planned completion timeline. I did do
 hand gripper exercises as I was able to fit them in in small
 interludes during the software installation and setup work.
+
+## 2026-12-12: skipped all exercises
+
+On Saturday 2026-12-12, I skipped all exercises. This was in order to
+fit in various personal chores and also not delay my sleep time too
+much, after spending much of the afternoon wrapping up loose threads
+from the day job.
