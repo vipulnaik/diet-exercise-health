@@ -1385,10 +1385,10 @@ insert into food_preparations_and_openings(preparation_or_opening_date, food_typ
   ('2026-12-07','TJ Walnuts',1,2,'2026-12-12',1),
   ('2026-12-08','Ezekiel Sprouted Flourless Tortillas',1,1,'2026-12-09',1),
   /* 2026-12-08 potatoes prep (second meal) (added olive oil, turmeric, cumin, cinnamon, cayenne pepper, and salt) */
-  ('2026-12-08','Gold potatoes 5 lb',0.5625,2,null,null), /* 2 remaining potatoes from old sack, used a little less than half of new sack */
-  ('2026-12-08','TJ Kale',1,2,null,null),
-  ('2026-12-08','TJ Petite Peas',0.5,2,null,null),
-  ('2026-12-08','Beefsteak tomato',3,2,null,null), /* 2 from old batch, 1 discarded from old batch due to spoilage, 1 from new batch, 4 remaining in new batch */
+  ('2026-12-08','Gold potatoes 5 lb',0.5625,2,'2026-12-13',2), /* 2 remaining potatoes from old sack, used a little less than half of new sack */
+  ('2026-12-08','TJ Kale',1,2,'2026-12-13',2),
+  ('2026-12-08','TJ Petite Peas',0.5,2,'2026-12-13',2),
+  ('2026-12-08','Beefsteak tomato',3,2,'2026-12-13',2), /* 2 from old batch, 1 discarded from old batch due to spoilage, 1 from new batch, 4 remaining in new batch */
   /* new bottle/packet openings as the old ones finished */
   ('2026-12-08','Kite Hill Greek Style Plant-Based Yogurt',1,2,'2026-12-09',2),
   ('2026-12-09','TJ Almond Milk',1,1,null,null),
@@ -1404,5 +1404,12 @@ insert into food_preparations_and_openings(preparation_or_opening_date, food_typ
   ('2026-12-13','TJ Miso Ginger Broth',1,1,null,null),
   ('2026-12-13','TJ Sauerkraut',1,1,null,null),
   ('2026-12-13','Ezekiel Sprouted Flourless Tortillas',1,1,null,null),
-  ('2026-12-13','Kite Hill Greek Style Plant-Based Yogurt',1,1,null,null);
+  ('2026-12-13','Kite Hill Greek Style Plant-Based Yogurt',1,1,null,null),
+  /* 2026-12-13 eggplant meal prep (second meal) (added olive oil, turmeric, cumin, cinnamon, cayenne pepper, and salt) */
+  ('2026-12-13','Eggplant',1,2,null,null),
+  ('2026-12-13','TJ Kale',1,2,null,null),
+  ('2026-12-13','TJ Carrots',1,2,null,null),
+  ('2026-12-13','Green bell pepper',4,2,null,null),
+  ('2026-12-13','Red bell pepper',2,2,null,null),
+  ('2026-12-13','Beefsteak tomato',4,2,null,null); /* all 4 from old batch (all larger than usual); did not start new batch of 4 tomatoes */
   /* Double-check the date and meal index before committing */
