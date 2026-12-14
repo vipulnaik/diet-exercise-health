@@ -1435,3 +1435,9 @@ On Saturday 2026-12-12, I skipped all exercises. This was in order to
 fit in various personal chores and also not delay my sleep time too
 much, after spending much of the afternoon wrapping up loose threads
 from the day job.
+
+## 2026-12-13: skipped all exercises
+
+On Sunday 2026-12-13, I skipped all exercises. This was to fit in a
+Trader Joe's trip in the afternoon and eggplant meal prep later in the
+day.
