@@ -815,7 +815,18 @@ insert into food_purchases(purchase_date, food_type, quantity, number_of_meals_c
   /* 2026-12-11 (Friday) Berkeley Bowl; total cost $99.87; checkout at 2:28 PM; paid by debit card; 17 items in transaction of which 5 were Seventh Generation dish soap bottles so 12 food items */
   ('2026-12-11','Lundberg Sustainable California White Jasmine Rice',2,0),
   ('2026-12-11','Lundberg Sustainable California White Basmati Rice',2,0),
-  ('2026-12-11','Kite Hill Greek Style Plant-Based Yogurt',8,0);
+  ('2026-12-11','Kite Hill Greek Style Plant-Based Yogurt',8,0),
+  /* 2026-12-13 (Sunday) Trader Joe's; total cost $53.49; checkout at 3:07 PM; paid by credit card; 21 items in transaction */
+  ('2026-12-13','Ezekiel Sprouted Flourless Tortillas',3,0),
+  ('2026-12-13','Beefsteak tomato',4,0), /* larger than usual, similar to last time */
+  ('2026-12-13','TJ Almond Milk',1,0),
+  ('2026-12-13','TJ Miso Ginger Broth',1,0),
+  ('2026-12-13','Green bell pepper',4,0),
+  ('2026-12-13','Eggplant',1,0),
+  ('2026-12-13','TJ Kale',1,0),
+  ('2026-12-13','TJ Carrots',1,0),
+  ('2026-12-13','TJ Walnuts',3,0),
+  ('2026-12-13','Red bell pepper',2,0);
   /* after entering a batch of data for a purchase:
   (a) eyeball for correct format
   (b) double-check date and C-s search to confirm correctness
