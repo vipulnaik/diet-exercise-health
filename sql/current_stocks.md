@@ -3,12 +3,12 @@
 | Asha Tea House ginger honey tea                    |                            0.0000 |                                    0.0000 |
 | Beefsteak tomato                                   |                            8.0000 |                                    3.0000 |
 | Eggplant                                           |                            1.0000 |                                    0.0000 |
-| Ezekiel Sprouted Flourless Tortillas               |                            3.0000 |                                    1.0000 |
+| Ezekiel Sprouted Flourless Tortillas               |                            2.0000 |                                    1.0000 |
 | Gold potatoes 5 lb                                 |                            0.5625 |                                    0.5625 |
 | Green bell pepper                                  |                            4.0000 |                                    0.0000 |
 | Imm Thai Street Food white rice                    |                            0.0000 |                                    0.0000 |
 | Imm Thai Street Food yellow curry tofu             |                            0.0000 |                                    0.0000 |
-| Kite Hill Greek Style Plant-Based Yogurt           |                            7.0000 |                                    1.0000 |
+| Kite Hill Greek Style Plant-Based Yogurt           |                            6.0000 |                                    1.0000 |
 | Kite Hill Unsweetened Plain Almond Milk Yogurt     |                            0.0000 |                                    0.0000 |
 | Lundberg Sustainable California White Basmati Rice |                            5.0000 |                                    0.0000 |
 | Lundberg Sustainable California White Jasmine Rice |                            4.0000 |                                    1.0000 |
@@ -31,10 +31,10 @@
 | TJ Green Lentils                                   |                            0.0000 |                                    0.0000 |
 | TJ Kale                                            |                            1.0000 |                                    1.0000 |
 | TJ Kimchi                                          |                            0.0000 |                                    0.0000 |
-| TJ Miso Ginger Broth                               |                            3.0000 |                                    0.0000 |
+| TJ Miso Ginger Broth                               |                            2.0000 |                                    1.0000 |
 | TJ Petite Peas                                     |                            1.5000 |                                    0.5000 |
 | TJ Roasted Seaweed                                 |                            2.0000 |                                    1.0000 |
-| TJ Sauerkraut                                      |                            2.0000 |                                    0.0000 |
+| TJ Sauerkraut                                      |                            1.0000 |                                    1.0000 |
 | TJ Turmeric                                        |                            3.0000 |                                    1.0000 |
 | TJ Walnuts                                         |                            9.0000 |                                    1.0000 |
 | TJ Whole Wheat Pita Bread                          |                            0.0000 |                                    0.0000 |
