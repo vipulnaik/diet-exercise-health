@@ -1441,3 +1441,12 @@ from the day job.
 On Sunday 2026-12-13, I skipped all exercises. This was to fit in a
 Trader Joe's trip in the afternoon and eggplant meal prep later in the
 day.
+
+## 2026-12-14: skipped strength exercises
+
+On Monday 2026-12-14, I was significantly delayed due to a few things
+on the day job. However, since I had skipped all exercises for the
+past two days, I didn't want to skip exercises again, so I did manage
+to fit in hand gripper exercises (in small interludes within the day
+job work) and also did indoor jogging. I was not able to fit in
+strength exercises.
