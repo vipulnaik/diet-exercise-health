@@ -1414,5 +1414,7 @@ insert into food_preparations_and_openings(preparation_or_opening_date, food_typ
   ('2026-12-13','Beefsteak tomato',4,2,null,null), /* all 4 from old batch (all larger than usual); did not start new batch of 4 tomatoes */
   /* new bottle/packet openings as the old ones finished */
   ('2026-12-14','TJ Almond Milk',1,2,null,null),
-  ('2026-12-14','Kite Hill Greek Style Plant-Based Yogurt',1,2,null,null);
+  ('2026-12-14','Kite Hill Greek Style Plant-Based Yogurt',1,2,null,null),
+  /* 2026-12-15 rice prep (first meal) (added turmeric, cumin, salt) */
+  ('2026-12-15','Lundberg Sustainable California White Basmati Rice',1,1,null,null);
   /* Double-check the date and meal index before committing */
