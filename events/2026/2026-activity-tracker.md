@@ -209,3 +209,8 @@ On Tuesday 2026-12-08, in the afternoon, I made a trip to downtown
 Berkeley. My first stop was at the Citibank branch to get
 quarters. After that, I headed to Trader Joe's for my usual food
 purchases, that I recorded [here](../../sql/food_purchases_2026.sql).
+
+## 2026-12-15
+
+On Tuesday 2026-12-15, in the afternoon, I made a trip to
+Walgreens for a few toiletries purchases.
