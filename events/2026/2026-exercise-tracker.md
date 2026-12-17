@@ -1450,3 +1450,8 @@ past two days, I didn't want to skip exercises again, so I did manage
 to fit in hand gripper exercises (in small interludes within the day
 job work) and also did indoor jogging. I was not able to fit in
 strength exercises.
+
+## 2026-12-16: skipped all exercises
+
+On Wednesday 2026-12-16, I skipped all exercises. This was to fit in a
+Trader Joe's trip in the afternoon and potatoes prep later in the day.
