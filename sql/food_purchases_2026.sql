@@ -826,7 +826,19 @@ insert into food_purchases(purchase_date, food_type, quantity, number_of_meals_c
   ('2026-12-13','TJ Kale',1,0),
   ('2026-12-13','TJ Carrots',1,0),
   ('2026-12-13','TJ Walnuts',3,0),
-  ('2026-12-13','Red bell pepper',2,0);
+  ('2026-12-13','Red bell pepper',2,0),
+  /* 2026-12-16 (Wednesday) Trader Joe's; total cost $45.15; checkout at 2:59 PM; paid by credit card; 17 items in transaction but I was billed for 15 */
+  ('2026-12-16','Gold potatoes 5 lb',1,0),
+  ('2026-12-16','TJ Almond Milk',1,0), /* original instead of unsweetened due to lack of stock, entering as unsweetened for ease of entry */
+  ('2026-12-16','Beefsteak tomato',4,0), /* larger than usual, similar to last time */
+  ('2026-12-16','TJ Miso Ginger Broth',1,0),
+  ('2026-12-16','TJ Cumin',1,0),
+  ('2026-12-16','TJ Cinnamon',1,0),
+  ('2026-12-16','TJ Turmeric',1,0),
+  ('2026-12-16','TJ English Shelled Peas',2,0),
+  ('2026-12-16','TJ Petite Peas',1,0),
+  ('2026-12-16','TJ Walnuts',3,0), /* I was billed for 1 */
+  ('2026-12-16','TJ Kale',1,0);
   /* after entering a batch of data for a purchase:
   (a) eyeball for correct format
   (b) double-check date and C-s search to confirm correctness
