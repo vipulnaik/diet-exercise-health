@@ -212,5 +212,10 @@ purchases, that I recorded [here](../../sql/food_purchases_2026.sql).
 
 ## 2026-12-15
 
-On Tuesday 2026-12-15, in the afternoon, I made a trip to
-Walgreens for a few toiletries purchases.
+On Tuesday 2026-12-15, in the afternoon, I made a trip to Walgreens
+for a few toiletries purchases.
+
+## 2026-12-18
+
+On Friday 2026-12-18, in the afternoon, I made a trip to Walgreens for
+a few toiletries purchases.
