@@ -1429,5 +1429,7 @@ insert into food_preparations_and_openings(preparation_or_opening_date, food_typ
   ('2026-12-16','Kite Hill Greek Style Plant-Based Yogurt',1,2,'2026-12-18',1),
   ('2026-12-16','TJ Walnuts',1,2,null,null),
   ('2026-12-17','TJ Roasted Seaweed',1,2,null,null),
-  ('2026-12-18','Kite Hill Greek Style Plant-Based Yogurt',1,1,null,null);
+  ('2026-12-18','Kite Hill Greek Style Plant-Based Yogurt',1,1,null,null),
+  /* 2026-12-18 rice prep (second meal) (added turmeric, cumin, salt) */
+  ('2026-12-18','Lundberg Sustainable California White Basmati Rice',1,2,null,null);
   /* Double-check the date and meal index before committing */
