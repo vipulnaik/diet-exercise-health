@@ -2,7 +2,7 @@ import shared, connection
 
 queries = [
     """
-    select * from food_purchases where purchase_date > curdate();
+    select * from food_purchases where purchase_date > date_add(curdate(), interval -5 hour);
 
     -- :o
 

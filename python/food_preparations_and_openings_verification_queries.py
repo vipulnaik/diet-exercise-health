@@ -2,7 +2,7 @@ import shared, connection
 
 queries = [
     """
-    select * from food_preparations_and_openings where preparation_or_opening_date > curdate();
+    select * from food_preparations_and_openings where preparation_or_opening_date > date_add(curdate(), interval -5 hour);
 
     -- :o
 
@@ -25,7 +25,7 @@ queries = [
     -- :o :o :o :o :o""",
 
     """
-    select * from food_preparations_and_openings where completion_date > curdate();
+    select * from food_preparations_and_openings where completion_date > date_add(curdate(), interval -5 hour);
 
     -- :o
 
