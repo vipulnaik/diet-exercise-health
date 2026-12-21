@@ -1455,3 +1455,9 @@ strength exercises.
 
 On Wednesday 2026-12-16, I skipped all exercises. This was to fit in a
 Trader Joe's trip in the afternoon and potatoes prep later in the day.
+
+## 2026-12-20: skipped all exercises
+
+On Sunday 2026-12-20, I skipped all exercises. This was to get a long
+enough continuous chunk of time to focus on secondary laptop
+retirement work.
