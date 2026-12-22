@@ -1401,7 +1401,7 @@ insert into food_preparations_and_openings(preparation_or_opening_date, food_typ
   ('2026-12-11','Ezekiel Sprouted Flourless Tortillas',1,2,'2026-12-13',1),
   ('2026-12-11','Kite Hill Greek Style Plant-Based Yogurt',1,2,'2026-12-13',1),
   ('2026-12-12','TJ Walnuts',1,1,'2026-12-16',2),
-  ('2026-12-13','TJ Miso Ginger Broth',1,1,null,null),
+  ('2026-12-13','TJ Miso Ginger Broth',1,1,'2026-12-21',2),
   ('2026-12-13','TJ Sauerkraut',1,1,null,null),
   ('2026-12-13','Ezekiel Sprouted Flourless Tortillas',1,1,'2026-12-15',1),
   ('2026-12-13','Kite Hill Greek Style Plant-Based Yogurt',1,1,'2026-12-14',2),
@@ -1413,7 +1413,7 @@ insert into food_preparations_and_openings(preparation_or_opening_date, food_typ
   ('2026-12-13','Red bell pepper',2,2,'2026-12-19',2),
   ('2026-12-13','Beefsteak tomato',4,2,'2026-12-19',2), /* all 4 from old batch (all larger than usual); did not start new batch of 4 tomatoes */
   /* new bottle/packet openings as the old ones finished */
-  ('2026-12-14','TJ Almond Milk',1,2,null,null),
+  ('2026-12-14','TJ Almond Milk',1,2,'2026-12-21',2),
   ('2026-12-14','Kite Hill Greek Style Plant-Based Yogurt',1,2,'2026-12-16',2),
   /* 2026-12-15 rice prep (first meal) (added turmeric, cumin, salt) */
   ('2026-12-15','Lundberg Sustainable California White Basmati Rice',1,1,'2026-12-18',2),
@@ -1435,5 +1435,13 @@ insert into food_preparations_and_openings(preparation_or_opening_date, food_typ
   /* new bottle/packet openings as the old ones finished */
   ('2026-12-19','Kite Hill Greek Style Plant-Based Yogurt',1,2,'2026-12-21',1),
   ('2026-12-20','TJ Walnuts',1,2,null,null),
-  ('2026-12-21','Kite Hill Greek Style Plant-Based Yogurt',1,1,null,null);
+  ('2026-12-21','Kite Hill Greek Style Plant-Based Yogurt',1,1,null,null),
+  /* 2026-12-21 potatoes prep (second meal) (NO KALE as I could not make a Trader Joe's trip due to time crunch created by various day job things to wrap up before the holidays) (added olive oil, turmeric, cumin, cinnamon, cayenne pepper, and salt) */
+  ('2026-12-21','Gold potatoes 5 lb',0.5,2,null,null), /* about half of the 5 lb bag */
+  -- MISSING KALE LINE HERE
+  ('2026-12-21','TJ Petite Peas',0.5,2,null,null), /* second half of peas packet */
+  ('2026-12-21','Beefsteak tomato',5,2,null,null), /* the only 1 from older batch, all 4 from newer (though still old) batch, none remaining */
+  /* new bottle/packet openings as the old ones finished */
+  ('2026-12-21','TJ Almond Milk',1,2,null,null),
+  ('2026-12-21','TJ Miso Ginger Broth',1,2,null,null);
   /* Double-check the date and meal index before committing */
