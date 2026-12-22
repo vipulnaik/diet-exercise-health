@@ -1461,3 +1461,9 @@ Trader Joe's trip in the afternoon and potatoes prep later in the day.
 On Sunday 2026-12-20, I skipped all exercises. This was to get a long
 enough continuous chunk of time to focus on secondary laptop
 retirement work.
+
+## 2026-12-21: skipped all exercises
+
+On Monday 2026-12-21, I skipped all exercises. This was due to a bunch
+of time-sensitive day job work (including work I hadn't anticipated)
+tied to deadline pressure created by the upcoming holidays.
