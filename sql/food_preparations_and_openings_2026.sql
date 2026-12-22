@@ -1437,7 +1437,7 @@ insert into food_preparations_and_openings(preparation_or_opening_date, food_typ
   ('2026-12-20','TJ Walnuts',1,2,null,null),
   ('2026-12-21','Kite Hill Greek Style Plant-Based Yogurt',1,1,null,null),
   /* 2026-12-21 potatoes prep (second meal) (NO KALE as I could not make a Trader Joe's trip due to time crunch created by various day job things to wrap up before the holidays) (added olive oil, turmeric, cumin, cinnamon, cayenne pepper, and salt) */
-  ('2026-12-21','Gold potatoes 5 lb',0.5,2,null,null), /* about half of the 5 lb bag */
+  ('2026-12-21','Gold potatoes 5 lb',0.5,2,null,null), /* about half of a new 5 lb bag, about half remains */
   -- MISSING KALE LINE HERE
   ('2026-12-21','TJ Petite Peas',0.5,2,null,null), /* second half of peas packet */
   ('2026-12-21','Beefsteak tomato',5,2,null,null), /* the only 1 from older batch, all 4 from newer (though still old) batch, none remaining */
