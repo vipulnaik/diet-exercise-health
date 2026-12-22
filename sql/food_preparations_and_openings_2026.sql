@@ -1440,7 +1440,7 @@ insert into food_preparations_and_openings(preparation_or_opening_date, food_typ
   ('2026-12-21','Gold potatoes 5 lb',0.5,2,null,null), /* about half of a new 5 lb bag, about half remains */
   -- MISSING KALE LINE HERE
   ('2026-12-21','TJ Petite Peas',0.5,2,null,null), /* second half of peas packet */
-  ('2026-12-21','Beefsteak tomato',5,2,null,null), /* the only 1 from older batch, all 4 from newer (though still old) batch, none remaining */
+  ('2026-12-21','Beefsteak tomato',5,2,null,null), /* the only 1 from older batch, all 4 from newer (though still old) batch, none remain */
   /* new bottle/packet openings as the old ones finished */
   ('2026-12-21','TJ Almond Milk',1,2,null,null),
   ('2026-12-21','TJ Miso Ginger Broth',1,2,null,null);
