@@ -1467,3 +1467,23 @@ retirement work.
 On Monday 2026-12-21, I skipped all exercises. This was due to a bunch
 of time-sensitive day job work (including work I hadn't anticipated)
 tied to deadline pressure created by the upcoming holidays.
+
+## 2026-12-22: skipped all exercises
+
+On Tuesday 2026-12-22, I skipped all exercises. This was in order to
+fit in two cyclic personal chores with long time block commitment: a
+trip to Trader Joe's in the afternoon, and rice prep later in the day.
+
+## 2026-12-23: skipped strength exercises
+
+On Wednesday 2026-12-23, I skipped strength exercises. This was
+because I was already fairly delayed after a Berkeley Bowl trip and
+delays in hand gripper exercises and jogging as I was multiplexing
+them with some Claude conversations.
+
+From a time availability perspective, it may have made sense to skip
+all exercises. However, since I had already skipped all exercises for
+the previous two consecutive days, I felt it was important to get at
+least some exercise in. I also expected that I would be able to use
+the coming holidays to more aggressively adjust my timing back to
+normal, so it was important to prioritize getting some exercise.
