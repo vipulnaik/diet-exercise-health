@@ -1445,11 +1445,13 @@ insert into food_preparations_and_openings(preparation_or_opening_date, food_typ
   ('2026-12-21','TJ Almond Milk',1,2,null,null),
   ('2026-12-21','TJ Miso Ginger Broth',1,2,null,null),
   /* 2026-12-22 Imm Thai Street Food takeout */
-  ('2026-12-22','Imm Thai Street Food yellow curry tofu',1,1,null,null),
+  ('2026-12-22','Imm Thai Street Food yellow curry tofu',1,1,'2026-12-23',2),
   ('2026-12-22','Imm Thai Street Food white rice',1,1,'2026-12-22',1),
   /* new bottle/packet openings as the old ones finished */
   ('2026-12-22','Kite Hill Greek Style Plant-Based Yogurt',1,1,null,null),
   ('2026-12-22','Ezekiel Sprouted Flourless Tortillas',1,1,'2026-12-23',1),
   /* 2026-12-22 rice prep (second meal) (added turmeric, cumin, salt) */
-  ('2026-12-22','Lundberg Sustainable California White Basmati Rice',1,2,null,null);
+  ('2026-12-22','Lundberg Sustainable California White Basmati Rice',1,2,null,null),
+  /* new bottle/packet openings as the old ones finished */
+  ('2026-12-23','Ezekiel Sprouted Flourless Tortillas',1,2,null,null);
   /* Double-check the date and meal index before committing */
