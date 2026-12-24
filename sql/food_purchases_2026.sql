@@ -838,7 +838,20 @@ insert into food_purchases(purchase_date, food_type, quantity, number_of_meals_c
   ('2026-12-16','TJ English Shelled Peas',2,0),
   ('2026-12-16','TJ Petite Peas',1,0),
   ('2026-12-16','TJ Walnuts',3,0), /* I was billed for 1 */
-  ('2026-12-16','TJ Kale',1,0);
+  ('2026-12-16','TJ Kale',1,0),
+  /* 2026-12-22 (Tuesday) Imm Thai Street Food takeout order placed 4:47 PM; total cost $17.89; paid by credit card */
+  ('2026-12-22','Imm Thai Street Food yellow curry tofu',1,0),
+  ('2026-12-22','Imm Thai Street Food white rice',1,0),
+  /* 2026-12-22 (Tuesday) Trader Joe's; total cost $42.44; checkout at 5:10 PM; paid by credit card; 16 items in transaction */
+  ('2026-12-22','TJ Sauerkraut',1,0),
+  ('2026-12-22','TJ Carrots',1,0),
+  ('2026-12-22','Ezekiel Sprouted Flourless Tortillas',3,0),
+  ('2026-12-22','TJ Kale',1,0),
+  ('2026-12-22','TJ Almond Milk',1,0),
+  ('2026-12-22','TJ Walnuts',2,0),
+  ('2026-12-22','TJ Roasted Seaweed',1,0),
+  ('2026-12-22','Red bell pepper',2,0),
+  ('2026-12-22','Green bell pepper',4,0);
   /* after entering a batch of data for a purchase:
   (a) eyeball for correct format
   (b) double-check date and C-s search to confirm correctness
