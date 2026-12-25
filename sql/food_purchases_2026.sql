@@ -854,7 +854,7 @@ insert into food_purchases(purchase_date, food_type, quantity, number_of_meals_c
   ('2026-12-22','Green bell pepper',4,0),
   /* 2026-12-23 (Wednesday) Berkeley Bowl; total cost $80.71; checkout at 3:48 PM; 12 items in transaction per official counting, of which 4 were Seventh Generation dish soap bottles, so 8 food items; however, that counts a set of 9 tomatoes as 1 item, so counting them separately we get 16 food items */
   ('2026-12-23','Lundberg Sustainable California White Basmati Rice',1,0),
-  ('2026-12-23','Beefsteak tomato',9,0), /* large tomatoes: 4.02 lb @ $5.89 / lb */
+  ('2026-12-23','Beefsteak tomato',9,0), /* large tomatoes: 4.02 lb @ $5.89 / lb; these are much smaller than the beefsteak tomatoes I have been getting from Trader Joe's the past few times */
   ('2026-12-23','Eggplant',1,0),
   ('2026-12-23','Kite Hill Greek Style Plant-Based Yogurt',5,0);
   /* after entering a batch of data for a purchase:
