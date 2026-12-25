@@ -1453,7 +1453,14 @@ insert into food_preparations_and_openings(preparation_or_opening_date, food_typ
   /* 2026-12-22 rice prep (second meal) (added turmeric, cumin, salt) */
   ('2026-12-22','Lundberg Sustainable California White Basmati Rice',1,2,null,null),
   /* new bottle/packet openings as the old ones finished */
-  ('2026-12-23','Ezekiel Sprouted Flourless Tortillas',1,2,null,null),
+  ('2026-12-23','Ezekiel Sprouted Flourless Tortillas',1,2,'2026-12-24',2),
   ('2026-12-24','Kite Hill Greek Style Plant-Based Yogurt',1,1,null,null),
-  ('2026-12-24','TJ Walnuts',1,1,null,null);
+  ('2026-12-24','TJ Walnuts',1,1,null,null),
+  /* 2026-12-24 eggplant meal prep (second meal) (added olive oil, turmeric, cumin, cinnamon, cayenne pepper, and salt) */
+  ('2026-12-24','Eggplant',1,2,null,null),
+  ('2026-12-24','TJ Kale',1,2,null,null),
+  ('2026-12-24','TJ Carrots',1,2,null,null),
+  ('2026-12-24','Green bell pepper',4,2,null,null),
+  ('2026-12-24','Red bell pepper',2,2,null,null),
+  ('2026-12-24','Beefsteak tomato',9,2,null,null); /* all 9 from new batch (smaller than usual: "large tomatoes" from Berkeley Bowl rather than true beefsteak), none remain */
   /* Double-check the date and meal index before committing */
