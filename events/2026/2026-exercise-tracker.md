@@ -1483,7 +1483,7 @@ them with some Claude conversations.
 
 From a time availability perspective, it may have made sense to skip
 all exercises. However, since I had already skipped all exercises for
-the previous two consecutive days, I felt it was important to get at
+the previous three consecutive days, I felt it was important to get at
 least some exercise in. I also expected that I would be able to use
 the coming holidays to more aggressively adjust my timing back to
 normal, so it was important to prioritize getting some exercise.
