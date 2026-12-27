@@ -1437,10 +1437,10 @@ insert into food_preparations_and_openings(preparation_or_opening_date, food_typ
   ('2026-12-20','TJ Walnuts',1,2,'2026-12-24',1),
   ('2026-12-21','Kite Hill Greek Style Plant-Based Yogurt',1,1,'2026-12-22',1),
   /* 2026-12-21 potatoes prep (second meal) (NO KALE as I could not make a Trader Joe's trip due to time crunch created by various day job things to wrap up before the holidays) (added olive oil, turmeric, cumin, cinnamon, cayenne pepper, and salt) */
-  ('2026-12-21','Gold potatoes 5 lb',0.5,2,null,null), /* about half of a new 5 lb bag, about half remains */
+  ('2026-12-21','Gold potatoes 5 lb',0.5,2,'2026-12-26',2), /* about half of a new 5 lb bag, about half remains */
   -- MISSING KALE LINE HERE
-  ('2026-12-21','TJ Petite Peas',0.5,2,null,null), /* second half of peas packet */
-  ('2026-12-21','Beefsteak tomato',5,2,null,null), /* the only 1 from older batch, all 4 from newer (though still old) batch, none remain */
+  ('2026-12-21','TJ Petite Peas',0.5,2,'2026-12-26',2), /* second half of peas packet */
+  ('2026-12-21','Beefsteak tomato',5,2,'2026-12-26',2), /* the only 1 from older batch, all 4 from newer (though still old) batch, none remain */
   /* new bottle/packet openings as the old ones finished */
   ('2026-12-21','TJ Almond Milk',1,2,null,null),
   ('2026-12-21','TJ Miso Ginger Broth',1,2,null,null),
@@ -1451,7 +1451,7 @@ insert into food_preparations_and_openings(preparation_or_opening_date, food_typ
   ('2026-12-22','Kite Hill Greek Style Plant-Based Yogurt',1,1,'2026-12-24',1),
   ('2026-12-22','Ezekiel Sprouted Flourless Tortillas',1,1,'2026-12-23',1),
   /* 2026-12-22 rice prep (second meal) (added turmeric, cumin, salt) */
-  ('2026-12-22','Lundberg Sustainable California White Basmati Rice',1,2,null,null),
+  ('2026-12-22','Lundberg Sustainable California White Basmati Rice',1,2,'2026-12-26',2),
   /* new bottle/packet openings as the old ones finished */
   ('2026-12-23','Ezekiel Sprouted Flourless Tortillas',1,2,'2026-12-24',2),
   ('2026-12-24','Kite Hill Greek Style Plant-Based Yogurt',1,1,'2026-12-25',2),
