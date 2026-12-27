@@ -1464,7 +1464,7 @@ insert into food_preparations_and_openings(preparation_or_opening_date, food_typ
   ('2026-12-24','Red bell pepper',2,2,null,null),
   ('2026-12-24','Beefsteak tomato',9,2,null,null), /* all 9 from new batch (smaller than usual: "large tomatoes" from Berkeley Bowl rather than true beefsteak), none remain */
   /* new bottle/packet openings as the old ones finished */
-  ('2026-12-25','Ezekiel Sprouted Flourless Tortillas',1,1,null,null),
+  ('2026-12-25','Ezekiel Sprouted Flourless Tortillas',1,1,'2026-12-26',1),
   ('2026-12-25','Kite Hill Greek Style Plant-Based Yogurt',1,2,null,null),
   ('2026-12-25','TJ Roasted Seaweed',1,2,null,null),
   /* 2026-12-26 rice prep (first meal) (added turmeric, cumin, salt) */
