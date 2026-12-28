@@ -856,7 +856,15 @@ insert into food_purchases(purchase_date, food_type, quantity, number_of_meals_c
   ('2026-12-23','Lundberg Sustainable California White Basmati Rice',1,0),
   ('2026-12-23','Beefsteak tomato',9,0), /* large tomatoes: 4.02 lb @ $5.89 / lb; these are much smaller than the beefsteak tomatoes I have been getting from Trader Joe's the past few times */
   ('2026-12-23','Eggplant',1,0),
-  ('2026-12-23','Kite Hill Greek Style Plant-Based Yogurt',5,0);
+  ('2026-12-23','Kite Hill Greek Style Plant-Based Yogurt',5,0),
+  /* 2026-12-27 (Sunday) Trader Joe's; total cost $43.52; checkout at 2:06 PM; paid by credit card; 18 items in transaction */
+  ('2026-12-27','TJ Roasted Seaweed',1,0),
+  ('2026-12-27','Gold potatoes 5 lb',1,0),
+  ('2026-12-27','TJ Carrots',1,0),
+  ('2026-12-27','TJ English Shelled Peas',2,0),
+  ('2026-12-27','Ezekiel Sprouted Flourless Tortillas',3,0),
+  ('2026-12-27','TJ Kale',1,0),
+  ('2026-12-27','Beefsteak tomato',9,0);
   /* after entering a batch of data for a purchase:
   (a) eyeball for correct format
   (b) double-check date and C-s search to confirm correctness
