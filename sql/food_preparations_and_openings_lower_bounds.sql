@@ -7,10 +7,10 @@ create table food_preparations_and_openings_lower_bounds(
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 
 insert into food_preparations_and_openings_lower_bounds(food_type, num_days, quantity_lower_bound) values
-  /* For rice, I should eventually switch to a broad food type verification query */
+  /* For rice and peas, I should eventually switch to a broad food type verification query, due to the multiple equal alternatives */
   -- ('Lundberg Sustainable California White Basmati Rice',12,1.85),
+  -- ('TJ Petite Peas',18,0.75),
   ('TJ Kale',10,2),
-  ('TJ Petite Peas',18,0.75),
   ('Beefsteak tomato',14,8),
   -- ('Roma tomato',14,12),
   ('TJ Almond Milk',10,1),
