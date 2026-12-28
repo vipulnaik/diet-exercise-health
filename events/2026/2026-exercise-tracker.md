@@ -1487,3 +1487,10 @@ the previous three consecutive days, I felt it was important to get at
 least some exercise in. I also expected that I would be able to use
 the coming holidays to more aggressively adjust my timing back to
 normal, so it was important to prioritize getting some exercise.
+
+## 2026-12-27: skipped all exercises
+
+On Sunday 2026-12-27, I skipped all exercises. This was to fit in a
+Trader Joe's trip as well as at least one round of regular laundry,
+both of which I wanted to get done before a forecasted period of five
+days of rain.
