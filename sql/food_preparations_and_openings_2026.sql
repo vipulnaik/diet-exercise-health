@@ -1442,7 +1442,7 @@ insert into food_preparations_and_openings(preparation_or_opening_date, food_typ
   ('2026-12-21','TJ Petite Peas',0.5,2,'2026-12-26',2), /* second half of peas packet */
   ('2026-12-21','Beefsteak tomato',5,2,'2026-12-26',2), /* the only 1 from older batch, all 4 from newer (though still old) batch, none remain */
   /* new bottle/packet openings as the old ones finished */
-  ('2026-12-21','TJ Almond Milk',1,2,null,null),
+  ('2026-12-21','TJ Almond Milk',1,2,'2026-12-28',1),
   ('2026-12-21','TJ Miso Ginger Broth',1,2,null,null),
   /* 2026-12-22 Imm Thai Street Food takeout */
   ('2026-12-22','Imm Thai Street Food yellow curry tofu',1,1,'2026-12-23',2),
@@ -1455,7 +1455,7 @@ insert into food_preparations_and_openings(preparation_or_opening_date, food_typ
   /* new bottle/packet openings as the old ones finished */
   ('2026-12-23','Ezekiel Sprouted Flourless Tortillas',1,2,'2026-12-24',2),
   ('2026-12-24','Kite Hill Greek Style Plant-Based Yogurt',1,1,'2026-12-25',2),
-  ('2026-12-24','TJ Walnuts',1,1,null,null),
+  ('2026-12-24','TJ Walnuts',1,1,'2026-12-28',1),
   /* 2026-12-24 eggplant meal prep (second meal) (added olive oil, turmeric, cumin, cinnamon, cayenne pepper, and salt) */
   ('2026-12-24','Eggplant',1,2,null,null),
   ('2026-12-24','TJ Kale',1,2,null,null),
@@ -1470,6 +1470,9 @@ insert into food_preparations_and_openings(preparation_or_opening_date, food_typ
   /* 2026-12-26 rice prep (first meal) (added turmeric, cumin, salt) */
   ('2026-12-26','Lundberg Sustainable California White Jasmine Rice',1,1,null,null),
   /* new bottle/packet openings as the old ones finished */
-  ('2026-12-27','Ezekiel Sprouted Flourless Tortillas',1,1,null,null),
-  ('2026-12-27','Kite Hill Greek Style Plant-Based Yogurt',1,1,null,null);
+  ('2026-12-27','Ezekiel Sprouted Flourless Tortillas',1,1,'2026-12-28',1),
+  ('2026-12-27','Kite Hill Greek Style Plant-Based Yogurt',1,1,null,null),
+  ('2026-12-28','Ezekiel Sprouted Flourless Tortillas',1,1,null,null),
+  ('2026-12-28','TJ Walnuts',1,1,null,null),
+  ('2026-12-28','TJ Almond Milk',1,1,null,null);
   /* Double-check the date and meal index before committing */
