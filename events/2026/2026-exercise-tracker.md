@@ -1494,3 +1494,10 @@ On Sunday 2026-12-27, I skipped all exercises. This was to fit in a
 Trader Joe's trip as well as at least one round of regular laundry,
 both of which I wanted to get done before a forecasted period of five
 days of rain.
+
+## 2026-12-28: skipped all exercises
+
+On Monday 2026-12-28, I skipped all exercises. This was to get a long,
+concentrated stretch of time to work on my laptop transition (new
+primary laptop, primary laptop demoted to secondary) as well as other
+related work (workstation cleaning) that made sense to do alongside.
