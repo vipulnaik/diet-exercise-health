@@ -1,10 +1,10 @@
 | food_type                                          | unopened_stock_at_estimation_time | partially_opened_stock_at_estimation_time |
 |----------------------------------------------------|-----------------------------------|-------------------------------------------|
 | Asha Tea House ginger honey tea                    |                            0.0000 |                                    0.0000 |
-| Beefsteak tomato                                   |                            9.0000 |                                    9.0000 |
+| Beefsteak tomato                                   |                            6.0000 |                                   12.0000 |
 | Eggplant                                           |                            0.0000 |                                    1.0000 |
 | Ezekiel Sprouted Flourless Tortillas               |                            0.0000 |                                    1.0000 |
-| Gold potatoes 5 lb                                 |                            1.5000 |                                    0.0000 |
+| Gold potatoes 5 lb                                 |                            1.0000 |                                    0.4375 |
 | Green bell pepper                                  |                            0.0000 |                                    4.0000 |
 | Imm Thai Street Food white rice                    |                            0.0000 |                                    0.0000 |
 | Imm Thai Street Food yellow curry tofu             |                            0.0000 |                                    0.0000 |
@@ -27,9 +27,9 @@
 | TJ Carrots                                         |                            1.0000 |                                    1.0000 |
 | TJ Cinnamon                                        |                            1.0000 |                                    1.0000 |
 | TJ Cumin                                           |                            4.0000 |                                    1.0000 |
-| TJ English Shelled Peas                            |                            2.0000 |                                    0.0000 |
+| TJ English Shelled Peas                            |                            0.0000 |                                    2.0000 |
 | TJ Green Lentils                                   |                            0.0000 |                                    0.0000 |
-| TJ Kale                                            |                            1.0000 |                                    1.0000 |
+| TJ Kale                                            |                            0.0000 |                                    2.0000 |
 | TJ Kimchi                                          |                            0.0000 |                                    0.0000 |
 | TJ Miso Ginger Broth                               |                            1.0000 |                                    1.0000 |
 | TJ Petite Peas                                     |                            2.0000 |                                    0.0000 |

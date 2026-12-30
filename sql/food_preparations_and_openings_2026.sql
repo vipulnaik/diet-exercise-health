@@ -1437,7 +1437,7 @@ insert into food_preparations_and_openings(preparation_or_opening_date, food_typ
   ('2026-12-20','TJ Walnuts',1,2,'2026-12-24',1),
   ('2026-12-21','Kite Hill Greek Style Plant-Based Yogurt',1,1,'2026-12-22',1),
   /* 2026-12-21 potatoes prep (second meal) (NO KALE as I could not make a Trader Joe's trip due to time crunch created by various day job things to wrap up before the holidays) (added olive oil, turmeric, cumin, cinnamon, cayenne pepper, and salt) */
-  ('2026-12-21','Gold potatoes 5 lb',0.5,2,'2026-12-26',2), /* about half of a new 5 lb bag, about half remains */
+  ('2026-12-21','Gold potatoes 5 lb',0.5625,2,'2026-12-26',2), /* about half of a new 5 lb bag, about half remains */
   -- MISSING KALE LINE HERE
   ('2026-12-21','TJ Petite Peas',0.5,2,'2026-12-26',2), /* second half of peas packet */
   ('2026-12-21','Beefsteak tomato',5,2,'2026-12-26',2), /* the only 1 from older batch, all 4 from newer (though still old) batch, none remain */
@@ -1477,5 +1477,10 @@ insert into food_preparations_and_openings(preparation_or_opening_date, food_typ
   ('2026-12-28','TJ Almond Milk',1,1,null,null),
   ('2026-12-28','TJ Miso Ginger Broth',1,2,null,null),
   ('2026-12-29','Kite Hill Greek Style Plant-Based Yogurt',1,1,null,null),
-  ('2026-12-29','Ezekiel Sprouted Flourless Tortillas',1,1,null,null);
+  ('2026-12-29','Ezekiel Sprouted Flourless Tortillas',1,1,null,null),
+  /* 2026-12-29 potatoes prep (second meal) (added olive oil, turmeric, cumin, cinnamon, cayenne pepper, and salt) */
+  ('2026-12-29','Gold potatoes 5 lb',0.4375,2,null,null), /* finished old bag, did not open new bag */
+  ('2026-12-29','TJ Kale',1,2,null,null),
+  ('2026-12-29','TJ English Shelled Peas',2,2,null,null),
+  ('2026-12-29','Beefsteak tomato',3,2,null,null); /* 3 of 9 from only batch; 6 remain */
   /* Double-check the date and meal index before committing */
