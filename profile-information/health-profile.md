@@ -316,11 +316,12 @@ Last substantive section update: October 28, 2026 (2026-10-28)
 
 #### Swirling
 
-I swirl water in the mouth for about 50 to 80 seconds and swallow it
-about 5 to 20 minutes after each meal. This is a quick way of
-clearing large particles from the mouth, and serves as a stopgap until
-I can do a full floss and rinse for a thorougher cleaning. I log both
-the act and duration of swirling in Slack self-chat logs.
+I swirl water in the mouth for about 60 to 160 seconds (usually about
+70 to 100 seconds) and swallow it about 5 to 20 minutes after each
+meal. This is a quick way of clearing large particles from the mouth,
+and serves as a stopgap until I can do a full floss and rinse for a
+thorougher cleaning. I log both the act and duration of swirling in
+Slack self-chat logs.
 
 Swirling is something that doesn't require access to a sink or special
 equipment, so it's a practice I can engage in even during the
@@ -408,14 +409,34 @@ froth and foam is getting in the way of brushing.
 * I start with the lingual (inner) tooth surfaces, generally doing
   maxillary before mandibular.
 
-* I then do the distal surfaces of the molars next to the now removed
-  wisdom teeth. These are the surfaces that would have been in an
-  interdental gap with the wisdom tooth, but now stand exposed.
+* I then do the distal surfaces of the second molars (the molars next
+  to the now-removed wisdom teeth), wrapping around and also covering
+  the facial and lingual surface of that molar. The distal surfaces
+  are the ones that would have been in an interdental gap with the
+  wisdom tooth, but now stand exposed. I've noticed an increased rate
+  of staining and plaque accumulation on all three surfaces (distal,
+  facial, and lingual) of the second molars, and my hope is that this
+  step, in addition to providing explicit coverage of the distal
+  surfaces, also provides much-needed additional coverage of the
+  facial and lingual surfaces of the second molars.
+
+  From an ease standpoint, the maxillary surfaces are easy to cover
+  explicitly, but for the mandibular surfaces, it's hard to precisely
+  cover the intended surfaces. I nonetheless try even for the
+  mandibular surfaces, because even if I don't get the exact surfaces,
+  extra strokes in that area are helpful.
 
 * I then proceed to the facial tooth surfaces, generally doing
   maxillary before mandibular. I pay particular attention to the
   mandibular incisors, making sure to cover them from several angles,
   given their propensity for soft plaque accumulation.
+
+  In light of more staining potential for the facial mandibular
+  central incisors due to their central position and curvature, I do
+  an additional round on these incisors holding my brush vertically as
+  opposed to horizontally for my usual round on the mandibular facial
+  surfaces, and doing light semicircular motions while moving the
+  brush head vertically.
 
 * I then do a quick round of the occlusal and incisal surfaces (the
   surfaces for chewing and biting respectively, i.e., the surfaces of
@@ -445,9 +466,10 @@ froth and foam is getting in the way of brushing.
 ##### Baking soda toothpaste
 
 About once every 2 to 5 days (aspirationally once every 2 days), after
-regular brushing, I lightly brush all lingual surface with a small
-amount of baking soda toothpaste. This is to reduce staining on the
-lingual surfaces, which is a known problem.
+regular brushing, I brush a subset of tooth surfaces that have known
+staining risk with baking soda toothpaste. This includes all lingual
+surfaces, the distal and facial surfaces of the second molars, and the
+facial surfaces of the two mandibular central incisors.
 
 ### Formal dental care
 
@@ -545,9 +567,10 @@ Date | Event type | Document link (if applicable) | Details
 2026-03-26 | Practice change (swirling) | N/A (mentioned briefly at [link](../logs/dental-self-exam-checklist-log.md#2026-03-26)) | The 2026-03-26 dental self-exam checklist execution surfaced that I had not been systematically following the practice (that I had decided on with the 2025-10-22 dental cleaning) of swirling water in my mouth shortly after each meal. I decided to formally start the practice and also to log it in Slack self-chat logs with `fswim` (finished swirling water in mouth) which would both serve as a reminder and allow me to audit adherence.
 2026-05-01 | Dental cleaning | [link](../events/2026/2026-05-01-dental-cleaning.md) | Dental cleaning at regular 6-month frequency; some issues, like soft plaque accumulation on specific surfaces including the facial mandibular incisors, were flagged, but overall the dental status was decent. This was also the appointment where my mouth lesion was classified as a mucocele by the hygienist rather than a mouth ulcer as I had been tentatively assuming.
 2026-05-19 | Practice change (swirling) (recording-only) | N/A (mentioned briefly at [link](../events/2026/2026-05-01-dental-cleaning.md#protocol-and-timing-improvements-to-regular-dental-hygiene)) | I began recording the duration for which I swirled water in mouth shortly after my meal, with a reference duration of 30 seconds. This was both for information purposes and to make sure I was swirling water for enough time.
-2026-10-18 | Documentation catch-up | N/A | I made several small updates to the documentation of my dental routine in the health profile document. Most of these were updates to time ranges (how long after meals I brush and floss). One change that affects practice as well is an increase in the swirling duration range from an original value of about 30 seconds to a new range of 50 to 80 seconds. This both reflects recent practice and sets guidance for future practice.
+2026-10-18 | Documentation catch-up for practice changes (brushing and swirling) | N/A | I made several small updates to the documentation of my dental routine in the health profile document. Most of these were updates to time ranges (how long after meals I brush and floss). One change that affects practice as well is an increase in the swirling duration range from an original value of about 30 seconds to a new range of 50 to 80 seconds. This both reflects recent practice and sets guidance for future practice.
 2026-10-26 | Practice change (brushing) | N/A | On 2026-10-19, I watched a couple of brushing videos and noticed that it mentioned brushing the occlusal and incisal surfaces. Prior to this, my brushing focus had been on facial and lingual surfaces, and occlusal and incisal surfaces only got covered as a side-effect. In the days after the video, I began experimenting with doing a quick round of the occlusal and incisal surfaces. I made the practice formal on 2026-10-26 and updated the documentation on 2026-10-28.
 2026-11-11 | Dental cleaning | [link](../events/2026/2026-11-11-dental-cleaning.md) | Dental cleaning at regular 6-month frequency; relatively clean slate; documentation pending
+2026-12-29 | Documentation catch-up for practice changes (brushing and swirling) | N/A | I made a number of minor edits describing slight changes to my brushing routine, including additional steps paying attention to specific tooth surfaces. I also updated the expected duration range for swirling to reflect the observed duration range over the past few weeks.
 
 ## Eye status
 
