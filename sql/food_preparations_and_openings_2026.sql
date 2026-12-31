@@ -1482,5 +1482,7 @@ insert into food_preparations_and_openings(preparation_or_opening_date, food_typ
   ('2026-12-29','Gold potatoes 5 lb',0.4375,2,null,null), /* finished old bag, did not open new bag */
   ('2026-12-29','TJ Kale',1,2,null,null),
   ('2026-12-29','TJ English Shelled Peas',2,2,null,null),
-  ('2026-12-29','Beefsteak tomato',3,2,null,null); /* 3 of 9 from only batch; 6 remain */
+  ('2026-12-29','Beefsteak tomato',3,2,null,null), /* 3 of 9 from only batch; 6 remain */
+  /* 2026-12-30 rice prep (first meal) (added turmeric, cumin, salt) */
+  ('2026-12-30','Lundberg Sustainable California White Jasmine Rice',1,1,null,null);
   /* Double-check the date and meal index before committing */
