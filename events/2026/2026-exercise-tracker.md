@@ -1501,3 +1501,13 @@ On Monday 2026-12-28, I skipped all exercises. This was to get a long,
 concentrated stretch of time to work on my laptop transition (new
 primary laptop, primary laptop demoted to secondary) as well as other
 related work (workstation cleaning) that made sense to do alongside.
+
+## 2026-12-30: skipped second half of strength exercises
+
+On Wednesday 2026-12-30, I did hand gripper exercises, indoor jogging,
+and the first half of strength exercises (dumb bells with weights 5,
+8, and 10 lbs). I skipped the second half (20 lb dumb bells,
+kettlebell squats, and push-ups). The decision to skip was both to
+conserve time and in response to the greater fatigue and lower
+strength (as seen in performance on the hand gripper exercises and the
+10 lb weights), which were likely driven by the cold weather.
