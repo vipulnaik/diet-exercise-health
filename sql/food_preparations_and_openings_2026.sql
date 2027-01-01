@@ -1473,7 +1473,7 @@ insert into food_preparations_and_openings(preparation_or_opening_date, food_typ
   ('2026-12-27','Ezekiel Sprouted Flourless Tortillas',1,1,'2026-12-28',1),
   ('2026-12-27','Kite Hill Greek Style Plant-Based Yogurt',1,1,'2026-12-29',1),
   ('2026-12-28','Ezekiel Sprouted Flourless Tortillas',1,1,'2026-12-29',1),
-  ('2026-12-28','TJ Walnuts',1,1,null,null),
+  ('2026-12-28','TJ Walnuts',1,1,'2026-12-31',2),
   ('2026-12-28','TJ Almond Milk',1,1,null,null),
   ('2026-12-28','TJ Miso Ginger Broth',1,2,null,null),
   ('2026-12-29','Kite Hill Greek Style Plant-Based Yogurt',1,1,'2026-12-30',2),
@@ -1487,5 +1487,7 @@ insert into food_preparations_and_openings(preparation_or_opening_date, food_typ
   ('2026-12-30','Lundberg Sustainable California White Jasmine Rice',1,1,null,null),
   /* new bottle/packet openings as the old ones finished */
   ('2026-12-30','TJ Sauerkraut',1,1,null,null),
-  ('2026-12-30','Kite Hill Greek Style Plant-Based Yogurt',1,2,null,null);
+  ('2026-12-30','Kite Hill Greek Style Plant-Based Yogurt',1,2,'2026-12-31',2),
+  ('2026-12-31','TJ Walnuts',1,2,null,null),
+  ('2026-12-31','Kite Hill Unsweetened Plain Almond Milk Yogurt',1,2,null,null);
   /* Double-check the date and meal index before committing */
