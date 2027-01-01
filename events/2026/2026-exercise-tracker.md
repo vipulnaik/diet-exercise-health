@@ -1511,3 +1511,10 @@ kettlebell squats, and push-ups). The decision to skip was both to
 conserve time and in response to the greater fatigue and lower
 strength (as seen in performance on the hand gripper exercises and the
 10 lb weights), which were likely driven by the cold weather.
+
+## 2026-12-31: skipped all exercises
+
+On Thursday 2026-12-31, I skipped all exercises to fit in some
+time-sensitive day job stuff in the early afternoon along with a trip
+to Berkeley Bowl to stock up on stuff, now that it had stopped
+raining, and before the two days of closure for the new year.
